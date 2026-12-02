@@ -143,7 +143,8 @@
     "perMonth": "/mes",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Vídeo",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Destacado"
   },
   "ContactBox": {
     "priceLabel": "Precio",
@@ -273,7 +274,8 @@
   "Home": {
     "featuredTitle": "Inmuebles destacados",
     "latestTitle": "Últimos inmuebles",
-    "showAll": "Ver todos"
+    "showAll": "Ver todos",
+    "popularTitle": "Inmuebles más populares"
   },
   "AgencyDashboard": {
     "registerHeading": "Registra tu agencia",
@@ -801,7 +803,9 @@
     "loan": "Préstamo",
     "ownFunds": "Fondos propios",
     "totalInterest": "Intereses totales",
-    "disclaimer": "Cálculo orientativo con tipos habituales del mercado. La oferta de tu banco puede variar."
+    "disclaimer": "Cálculo orientativo con tipos habituales del mercado. La oferta de tu banco puede variar.",
+    "propertyPrice": "Precio del inmueble",
+    "searchUpTo": "Ver inmuebles hasta {price}"
   },
   "Nearby": {
     "title": "Alrededores",

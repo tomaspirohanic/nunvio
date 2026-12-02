@@ -143,7 +143,8 @@
     "perMonth": "/mois",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Vidéo",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Premium"
   },
   "ContactBox": {
     "priceLabel": "Prix",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Biens premium",
     "latestTitle": "Dernières annonces",
-    "showAll": "Tout afficher"
+    "showAll": "Tout afficher",
+    "popularTitle": "Biens les plus populaires"
   },
   "DashboardProperties": {
     "title": "Mes biens",
@@ -800,7 +802,9 @@
     "loan": "Prêt",
     "ownFunds": "Apport personnel",
     "totalInterest": "Total des intérêts",
-    "disclaimer": "Calcul indicatif avec des taux habituels du marché. L'offre de votre banque peut différer."
+    "disclaimer": "Calcul indicatif avec des taux habituels du marché. L'offre de votre banque peut différer.",
+    "propertyPrice": "Prix du bien",
+    "searchUpTo": "Voir les biens jusqu'à {price}"
   },
   "Nearby": {
     "title": "À proximité",

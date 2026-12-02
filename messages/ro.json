@@ -143,7 +143,8 @@
     "perMonth": "/lună",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Video",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Premium"
   },
   "ContactBox": {
     "priceLabel": "Preț",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Proprietăți premium",
     "latestTitle": "Cele mai noi proprietăți",
-    "showAll": "Vezi toate"
+    "showAll": "Vezi toate",
+    "popularTitle": "Cele mai populare proprietăți"
   },
   "DashboardProperties": {
     "title": "Proprietățile mele",
@@ -800,7 +802,9 @@
     "loan": "Credit",
     "ownFunds": "Fonduri proprii",
     "totalInterest": "Dobândă totală",
-    "disclaimer": "Calcul orientativ cu dobânzi tipice de piață. Oferta băncii tale poate diferi."
+    "disclaimer": "Calcul orientativ cu dobânzi tipice de piață. Oferta băncii tale poate diferi.",
+    "propertyPrice": "Prețul proprietății",
+    "searchUpTo": "Arată proprietăți până la {price}"
   },
   "Nearby": {
     "title": "În apropiere",

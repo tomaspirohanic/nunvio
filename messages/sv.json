@@ -143,7 +143,8 @@
     "perMonth": "/månad",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Video",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Premium"
   },
   "ContactBox": {
     "priceLabel": "Pris",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Premiumbostäder",
     "latestTitle": "Senaste bostäderna",
-    "showAll": "Visa alla"
+    "showAll": "Visa alla",
+    "popularTitle": "Mest populära bostäder"
   },
   "DashboardProperties": {
     "title": "Mina bostäder",
@@ -800,7 +802,9 @@
     "loan": "Lån",
     "ownFunds": "Egna medel",
     "totalInterest": "Total ränta",
-    "disclaimer": "Ungefärlig beräkning med typiska marknadsräntor. Din banks erbjudande kan skilja sig."
+    "disclaimer": "Ungefärlig beräkning med typiska marknadsräntor. Din banks erbjudande kan skilja sig.",
+    "propertyPrice": "Bostadens pris",
+    "searchUpTo": "Visa bostäder upp till {price}"
   },
   "Nearby": {
     "title": "I närheten",

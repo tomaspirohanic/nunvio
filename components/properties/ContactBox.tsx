@@ -6,6 +6,7 @@ import PropertyPrice from "@/components/properties/PropertyPrice";
 import type { Currency as PrismaCurrency } from "@prisma/client";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/src/i18n/routing";
+import { localizeCountryName } from "@/lib/country-display";
 import { submitPropertyInquiry } from "@/actions/inquiries";
 
 type ContactBoxProperty = {
@@ -72,7 +73,7 @@ export default function ContactBox({
       return {
         initials: initialsFromName(agency.name),
         name: agency.name,
-        subtitle: `${agency.city}, ${agency.country}`,
+        subtitle: `${agency.city}, ${localizeCountryName(agency.country, locale)}`,
         logoUrl: agency.logoUrl ?? null,
         agencyId: agency.id,
       };
@@ -84,7 +85,7 @@ export default function ContactBox({
       logoUrl: null as string | null,
       agencyId: null as string | null,
     };
-  }, [agency, owner, t]);
+  }, [agency, owner, t, locale]);
 
   async function onSubmit(e: FormEvent) {
     e.preventDefault();
@@ -148,7 +149,7 @@ export default function ContactBox({
           {display.agencyId && (
             <Link
               href={`/agencies/${display.agencyId}`}
-              className="mt-1 inline-block text-sm font-medium text-blue-600 hover:underline"
+              className="mt-1 inline-block text-sm font-medium text-red-600 hover:underline"
             >
               {t("viewAgency")} →
             </Link>
@@ -171,7 +172,7 @@ export default function ContactBox({
           <div className="text-xs text-gray-500">{t("phoneLabel")}</div>
           <a
             href={`tel:${phoneNumber}`}
-            className="text-sm font-semibold text-gray-900 hover:text-blue-600"
+            className="text-sm font-semibold text-gray-900 hover:text-red-600"
           >
             {phoneNumber}
           </a>

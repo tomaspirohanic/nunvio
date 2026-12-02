@@ -143,7 +143,8 @@
     "perMonth": "/kk",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Video",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Premium"
   },
   "ContactBox": {
     "priceLabel": "Hinta",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Premium-kohteet",
     "latestTitle": "Uusimmat kohteet",
-    "showAll": "Näytä kaikki"
+    "showAll": "Näytä kaikki",
+    "popularTitle": "Suosituimmat kohteet"
   },
   "DashboardProperties": {
     "title": "Omat kohteet",
@@ -800,7 +802,9 @@
     "loan": "Laina",
     "ownFunds": "Omat varat",
     "totalInterest": "Korot yhteensä",
-    "disclaimer": "Suuntaa-antava laskelma tyypillisillä markkinakoroilla. Pankkisi tarjous voi poiketa."
+    "disclaimer": "Suuntaa-antava laskelma tyypillisillä markkinakoroilla. Pankkisi tarjous voi poiketa.",
+    "propertyPrice": "Kohteen hinta",
+    "searchUpTo": "Näytä kohteet {price} asti"
   },
   "Nearby": {
     "title": "Lähistöllä",

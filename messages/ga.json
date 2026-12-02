@@ -143,7 +143,8 @@
     "perMonth": "/mí",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Físeán",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Préimhe"
   },
   "ContactBox": {
     "priceLabel": "Praghas",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Réadmhaoine préimhe",
     "latestTitle": "Na réadmhaoine is déanaí",
-    "showAll": "Taispeáin uile"
+    "showAll": "Taispeáin uile",
+    "popularTitle": "Na réadmhaoine is mó éilimh"
   },
   "DashboardProperties": {
     "title": "Mo réadmhaoine",
@@ -800,7 +802,9 @@
     "loan": "Iasacht",
     "ownFunds": "Do chistí féin",
     "totalInterest": "Ús iomlán",
-    "disclaimer": "Ríomh táscach le rátaí tipiciúla margaidh. D'fhéadfadh tairiscint do bhainc a bheith difriúil."
+    "disclaimer": "Ríomh táscach le rátaí tipiciúla margaidh. D'fhéadfadh tairiscint do bhainc a bheith difriúil.",
+    "propertyPrice": "Praghas na réadmhaoine",
+    "searchUpTo": "Taispeáin réadmhaoin suas le {price}"
   },
   "Nearby": {
     "title": "In aice láimhe",
