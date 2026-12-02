@@ -113,7 +113,13 @@
     "typeLandCommercial": "Erhverv",
     "typeLandGarden": "Haver",
     "onlyReduced": "Kun nedsat pris",
-    "listShow": "Vis liste"
+    "listShow": "Vis liste",
+    "viewLabel": "Visning",
+    "viewList": "Liste",
+    "viewSplit": "Liste + kort",
+    "viewMap": "Kort",
+    "viewResize": "Ændr bredden på liste og kort",
+    "viewListCount": "Liste ({count})"
   },
   "Properties": {
     "title": "Boliger",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Grænseoverskridende boligsøgning i hele Europa.",
     "properties": "Boliger",
-    "partners": "Partnere / XML",
+    "partners": "Mæglertilslutning",
     "login": "Log ind",
     "register": "Opret konto",
     "privacy": "Privatliv",
     "terms": "Vilkår",
-    "copyright": "© {year} Nunvio. Alle rettigheder forbeholdes."
+    "copyright": "© {year} Nunvio. Alle rettigheder forbeholdes.",
+    "colSearch": "Søg",
+    "flatsSale": "Lejligheder til salg",
+    "housesSale": "Huse til salg",
+    "rent": "Til leje",
+    "prices": "Boligpriser",
+    "colAgencies": "For mæglere",
+    "connect": "Tilslut annoncer",
+    "addListing": "Opret annonce",
+    "colCompany": "Nunvio",
+    "contact": "Kontakt"
   },
   "Partners": {
     "title": "Tilslutning for ejendomsmæglere",

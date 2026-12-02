@@ -17,41 +17,44 @@ export default function Header() {
 
   return (
     <header className="border-b border-gray-200 bg-white sticky top-0 z-50 shadow-sm">
-      <div className="container mx-auto px-4">
-        {/* Desktop Layout: CSS Grid with centered logo */}
-        <div className="hidden md:grid md:grid-cols-3 items-center h-16">
-          {/* Left: Navigation Links */}
-          <nav className="flex items-center gap-4">
-            <Link
-              href="/"
-              className="text-gray-700 hover:text-blue-600 transition-colors px-3 py-2"
-            >
-              {t("home")}
-            </Link>
-            <Link
-              href="/properties"
-              className="text-gray-700 hover:text-blue-600 transition-colors px-3 py-2"
-            >
-              {t("properties")}
-            </Link>
-          </nav>
-
-          {/* Center: Logo */}
-          <div className="flex justify-center">
-            <Link href="/" className="text-xl md:text-2xl font-bold text-gray-900 hover:text-blue-600 transition-colors">
+      <div className="mx-auto max-w-7xl px-4">
+        {/* Desktop: logo + navigation left, actions right. (The old 3-column
+            grid with a centred logo let the buttons overlap the logo on
+            smaller laptops.) */}
+        <div className="hidden md:flex items-center justify-between gap-6 h-16">
+          <div className="flex min-w-0 items-center gap-6 lg:gap-8">
+            <Link href="/" className="shrink-0 text-2xl font-bold tracking-tight text-gray-900">
               Nunvio
             </Link>
+            <nav className="flex items-center gap-1">
+              <Link
+                href="/"
+                className={`hidden lg:block rounded-lg px-3 py-2 text-sm font-medium transition-colors hover:bg-gray-50 hover:text-gray-950 ${
+                  pathname === "/" ? "text-gray-950" : "text-gray-600"
+                }`}
+              >
+                {t("home")}
+              </Link>
+              <Link
+                href="/properties"
+                className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors hover:bg-gray-50 hover:text-gray-950 ${
+                  pathname.startsWith("/properties") ? "text-gray-950" : "text-gray-600"
+                }`}
+              >
+                {t("properties")}
+              </Link>
+            </nav>
           </div>
 
           {/* Right: Actions */}
-          <div className="flex items-center justify-end gap-4 lg:gap-6">
+          <div className="flex shrink-0 items-center justify-end gap-2 lg:gap-4">
             {status === "loading" ? (
               <div className="w-28 h-10 bg-gray-100 rounded-lg animate-pulse shrink-0" />
             ) : session ? (
               <>
                 <Link
                   href="/dashboard"
-                  className="text-gray-700 hover:text-blue-600 transition-colors px-3 py-2 hidden lg:block whitespace-nowrap shrink-0"
+                  className="text-gray-700 hover:text-red-600 transition-colors px-3 py-2 hidden lg:block whitespace-nowrap shrink-0"
                 >
                   {t("dashboard")}
                 </Link>
@@ -72,7 +75,7 @@ export default function Header() {
                 </AddPropertyButton>
                 <Link
                   href="/login"
-                  className="px-4 py-2 text-gray-700 hover:text-blue-600 transition-colors whitespace-nowrap shrink-0"
+                  className="px-3 py-2 text-sm font-medium text-gray-700 hover:text-red-600 transition-colors whitespace-nowrap shrink-0"
                 >
                   {t("login")}
                 </Link>
@@ -84,13 +87,13 @@ export default function Header() {
 
         {/* Mobile Layout: Hamburger Menu */}
         <div className="md:hidden flex justify-between items-center h-16">
-          <Link href="/" className="text-xl font-bold text-gray-900 hover:text-blue-600 transition-colors">
+          <Link href="/" className="text-xl font-bold text-gray-900 hover:text-red-600 transition-colors">
             Nunvio
           </Link>
           
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="p-2 text-gray-700 hover:text-blue-600 transition-colors"
+            className="p-2 text-gray-700 hover:text-red-600 transition-colors"
             aria-label={tc("toggleMenu")}
           >
             {isMobileMenuOpen ? (
@@ -110,14 +113,14 @@ export default function Header() {
           <div className="md:hidden border-t border-gray-200 py-4 space-y-2">
             <Link
               href="/"
-              className="block px-4 py-2 text-gray-700 hover:text-blue-600 hover:bg-gray-50 transition-colors"
+              className="block px-4 py-2 text-gray-700 hover:text-red-600 hover:bg-gray-50 transition-colors"
               onClick={() => setIsMobileMenuOpen(false)}
             >
               {t("home")}
             </Link>
             <Link
               href="/properties"
-              className="block px-4 py-2 text-gray-700 hover:text-blue-600 hover:bg-gray-50 transition-colors"
+              className="block px-4 py-2 text-gray-700 hover:text-red-600 hover:bg-gray-50 transition-colors"
               onClick={() => setIsMobileMenuOpen(false)}
             >
               {t("properties")}
@@ -126,7 +129,7 @@ export default function Header() {
               <>
                 <Link
                   href="/dashboard"
-                  className="block px-4 py-2 text-gray-700 hover:text-blue-600 hover:bg-gray-50 transition-colors"
+                  className="block px-4 py-2 text-gray-700 hover:text-red-600 hover:bg-gray-50 transition-colors"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   {t("dashboard")}
@@ -145,7 +148,7 @@ export default function Header() {
             {status !== "loading" && !session && (
               <Link
                 href="/login"
-                className="block px-4 py-2 text-gray-700 hover:text-blue-600 hover:bg-gray-50 transition-colors"
+                className="block px-4 py-2 text-gray-700 hover:text-red-600 hover:bg-gray-50 transition-colors"
                 onClick={() => setIsMobileMenuOpen(false)}
               >
                 {t("login")}

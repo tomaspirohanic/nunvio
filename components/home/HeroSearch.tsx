@@ -352,7 +352,7 @@ export default function HeroSearch() {
               </svg>
               <span>{t("filters")}</span>
               {hasAdvancedFilters && (
-                <span className="bg-blue-600 text-white text-xs rounded-full w-4 h-4 flex items-center justify-center">
+                <span className="bg-red-600 text-white text-xs rounded-full w-4 h-4 flex items-center justify-center">
                   1
                 </span>
               )}

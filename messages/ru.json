@@ -113,7 +113,13 @@
     "typeLandCommercial": "Коммерческий",
     "typeLandGarden": "Сады",
     "onlyReduced": "Только со сниженной ценой",
-    "listShow": "Показать список"
+    "listShow": "Показать список",
+    "viewLabel": "Вид",
+    "viewList": "Список",
+    "viewSplit": "Список + карта",
+    "viewMap": "Карта",
+    "viewResize": "Изменить ширину списка и карты",
+    "viewListCount": "Список ({count})"
   },
   "Properties": {
     "title": "Недвижимость",
@@ -405,7 +411,17 @@
     "privacy": "Конфиденциальность",
     "terms": "Условия",
     "copyright": "© {year} Nunvio. Все права защищены.",
-    "partners": "Партнёры / XML"
+    "partners": "Подключение агентств",
+    "colSearch": "Поиск",
+    "flatsSale": "Квартиры на продажу",
+    "housesSale": "Дома на продажу",
+    "rent": "Аренда",
+    "prices": "Цены на недвижимость",
+    "colAgencies": "Для агентств",
+    "connect": "Подключение объявлений",
+    "addListing": "Добавить объявление",
+    "colCompany": "Nunvio",
+    "contact": "Контакты"
   },
   "Privacy": {
     "title": "Политика конфиденциальности",

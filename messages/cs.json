@@ -113,7 +113,13 @@
     "typeLandCommercial": "Komerční",
     "typeLandGarden": "Zahrady",
     "onlyReduced": "Jen zlevněné",
-    "listShow": "Zobrazit seznam"
+    "listShow": "Zobrazit seznam",
+    "viewLabel": "Zobrazení",
+    "viewList": "Seznam",
+    "viewSplit": "Seznam + mapa",
+    "viewMap": "Mapa",
+    "viewResize": "Změnit šířku seznamu a mapy",
+    "viewListCount": "Seznam ({count})"
   },
   "Properties": {
     "title": "Nemovitosti",
@@ -413,12 +419,22 @@
   "Footer": {
     "tagline": "Hledání nemovitostí napříč Evropou.",
     "properties": "Nemovitosti",
-    "partners": "Partneři / XML",
+    "partners": "Napojení pro kanceláře",
     "login": "Přihlásit se",
     "register": "Registrace",
     "privacy": "Ochrana osobních údajů",
     "terms": "Podmínky",
-    "copyright": "© {year} Nunvio. Všechna práva vyhrazena."
+    "copyright": "© {year} Nunvio. Všechna práva vyhrazena.",
+    "colSearch": "Hledat",
+    "flatsSale": "Byty na prodej",
+    "housesSale": "Domy na prodej",
+    "rent": "Pronájem",
+    "prices": "Ceny nemovitostí",
+    "colAgencies": "Pro realitní kanceláře",
+    "connect": "Napojení inzerátů",
+    "addListing": "Přidat inzerát",
+    "colCompany": "Nunvio",
+    "contact": "Kontakt"
   },
   "Partners": {
     "title": "Napojení pro realitní kanceláře",

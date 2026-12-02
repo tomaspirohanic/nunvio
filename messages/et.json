@@ -113,7 +113,13 @@
     "typeLandCommercial": "Ärimaa",
     "typeLandGarden": "Aiamaad",
     "onlyReduced": "Ainult alandatud hind",
-    "listShow": "Näita loendit"
+    "listShow": "Näita loendit",
+    "viewLabel": "Vaade",
+    "viewList": "Loend",
+    "viewSplit": "Loend + kaart",
+    "viewMap": "Kaart",
+    "viewResize": "Muuda loendi ja kaardi laiust",
+    "viewListCount": "Loend ({count})"
   },
   "Properties": {
     "title": "Kinnisvara",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Piiriülene kinnisvaraotsing kogu Euroopas.",
     "properties": "Kinnisvara",
-    "partners": "Partnerid / XML",
+    "partners": "Maaklerite ühendus",
     "login": "Logi sisse",
     "register": "Registreeru",
     "privacy": "Privaatsus",
     "terms": "Tingimused",
-    "copyright": "© {year} Nunvio. Kõik õigused kaitstud."
+    "copyright": "© {year} Nunvio. Kõik õigused kaitstud.",
+    "colSearch": "Otsing",
+    "flatsSale": "Müüdavad korterid",
+    "housesSale": "Müüdavad majad",
+    "rent": "Üürile",
+    "prices": "Kinnisvarahinnad",
+    "colAgencies": "Maakleritele",
+    "connect": "Kuulutuste ühendamine",
+    "addListing": "Lisa kuulutus",
+    "colCompany": "Nunvio",
+    "contact": "Kontakt"
   },
   "Partners": {
     "title": "Ühendus kinnisvarabüroodele",

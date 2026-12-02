@@ -113,7 +113,13 @@
     "typeLandCommercial": "Kommersiell",
     "typeLandGarden": "Trädgårdar",
     "onlyReduced": "Endast sänkt pris",
-    "listShow": "Visa lista"
+    "listShow": "Visa lista",
+    "viewLabel": "Vy",
+    "viewList": "Lista",
+    "viewSplit": "Lista + karta",
+    "viewMap": "Karta",
+    "viewResize": "Ändra bredd på lista och karta",
+    "viewListCount": "Lista ({count})"
   },
   "Properties": {
     "title": "Bostäder",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Gränsöverskridande bostadssök i hela Europa.",
     "properties": "Bostäder",
-    "partners": "Partner / XML",
+    "partners": "Mäklaranslutning",
     "login": "Logga in",
     "register": "Registrera",
     "privacy": "Integritet",
     "terms": "Villkor",
-    "copyright": "© {year} Nunvio. Alla rättigheter förbehållna."
+    "copyright": "© {year} Nunvio. Alla rättigheter förbehållna.",
+    "colSearch": "Sök",
+    "flatsSale": "Lägenheter till salu",
+    "housesSale": "Hus till salu",
+    "rent": "Uthyrning",
+    "prices": "Bostadspriser",
+    "colAgencies": "För mäklare",
+    "connect": "Anslut annonser",
+    "addListing": "Lägg upp annons",
+    "colCompany": "Nunvio",
+    "contact": "Kontakt"
   },
   "Partners": {
     "title": "Anslutning för mäklare",

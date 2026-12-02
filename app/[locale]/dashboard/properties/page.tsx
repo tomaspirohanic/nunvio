@@ -117,7 +117,7 @@ export default async function PropertiesPage({ searchParams }: PropertiesPagePro
         <h1 className="text-3xl font-bold">{tDashboard("title")}</h1>
         <Link
           href="/dashboard/properties/new"
-          className="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors"
+          className="bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition-colors"
         >
           {tDashboard("createPropertyButton")}
         </Link>

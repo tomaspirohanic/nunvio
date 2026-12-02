@@ -113,7 +113,13 @@
     "typeLandCommercial": "Kereskedelmi",
     "typeLandGarden": "Kertek",
     "onlyReduced": "Csak csökkentett ár",
-    "listShow": "Lista megjelenítése"
+    "listShow": "Lista megjelenítése",
+    "viewLabel": "Nézet",
+    "viewList": "Lista",
+    "viewSplit": "Lista + térkép",
+    "viewMap": "Térkép",
+    "viewResize": "Lista és térkép szélességének módosítása",
+    "viewListCount": "Lista ({count})"
   },
   "Properties": {
     "title": "Ingatlanok",
@@ -405,7 +411,17 @@
     "privacy": "Adatvédelem",
     "terms": "Feltételek",
     "copyright": "© {year} Nunvio. Minden jog fenntartva.",
-    "partners": "Partnerek / XML"
+    "partners": "Irodai csatlakozás",
+    "colSearch": "Keresés",
+    "flatsSale": "Eladó lakások",
+    "housesSale": "Eladó házak",
+    "rent": "Kiadó",
+    "prices": "Ingatlanárak",
+    "colAgencies": "Ingatlanirodáknak",
+    "connect": "Hirdetések csatlakoztatása",
+    "addListing": "Hirdetés feladása",
+    "colCompany": "Nunvio",
+    "contact": "Kapcsolat"
   },
   "Privacy": {
     "title": "Adatvédelmi tájékoztató",

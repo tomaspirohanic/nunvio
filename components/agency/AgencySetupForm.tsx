@@ -22,7 +22,7 @@ export default function AgencySetupForm({ createAgency }: AgencySetupFormProps) 
   const [error, setError] = useState<string | null>(null);
 
   const inputClass =
-    "w-full px-3 py-2 border border-gray-300 rounded-md bg-white text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500";
+    "w-full px-3 py-2 border border-gray-300 rounded-md bg-white text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-red-500";
 
   async function handleSubmit(formData: FormData) {
     setIsSubmitting(true);
@@ -193,7 +193,7 @@ export default function AgencySetupForm({ createAgency }: AgencySetupFormProps) 
         <button
           type="submit"
           disabled={isSubmitting}
-          className="flex-1 bg-blue-600 text-white px-6 py-3 rounded-md hover:bg-blue-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed font-medium"
+          className="flex-1 bg-red-600 text-white px-6 py-3 rounded-md hover:bg-red-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed font-medium"
         >
           {isSubmitting ? t("creatingAgencyText") : t("createAgencyButton")}
         </button>

@@ -113,7 +113,13 @@
     "typeLandCommercial": "商業用地",
     "typeLandGarden": "庭",
     "onlyReduced": "値下げ物件のみ",
-    "listShow": "リストを表示"
+    "listShow": "リストを表示",
+    "viewLabel": "表示",
+    "viewList": "リスト",
+    "viewSplit": "リスト＋地図",
+    "viewMap": "地図",
+    "viewResize": "リストと地図の幅を変更",
+    "viewListCount": "リスト（{count}）"
   },
   "Properties": {
     "title": "物件",
@@ -405,7 +411,17 @@
     "privacy": "プライバシー",
     "terms": "利用規約",
     "copyright": "© {year} Nunvio. All rights reserved.",
-    "partners": "パートナー / XML"
+    "partners": "会社連携",
+    "colSearch": "検索",
+    "flatsSale": "売りマンション",
+    "housesSale": "売り一戸建て",
+    "rent": "賃貸",
+    "prices": "不動産価格",
+    "colAgencies": "不動産会社向け",
+    "connect": "物件連携",
+    "addListing": "物件を掲載",
+    "colCompany": "Nunvio",
+    "contact": "お問い合わせ"
   },
   "Privacy": {
     "title": "プライバシーポリシー",

@@ -113,7 +113,13 @@
     "typeLandCommercial": "Търговски",
     "typeLandGarden": "Градини",
     "onlyReduced": "Само с намалена цена",
-    "listShow": "Покажи списъка"
+    "listShow": "Покажи списъка",
+    "viewLabel": "Изглед",
+    "viewList": "Списък",
+    "viewSplit": "Списък + карта",
+    "viewMap": "Карта",
+    "viewResize": "Промяна на ширината на списъка и картата",
+    "viewListCount": "Списък ({count})"
   },
   "Properties": {
     "title": "Имоти",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Търсене на имоти отвъд границите в цяла Европа.",
     "properties": "Имоти",
-    "partners": "Партньори / XML",
+    "partners": "Свързване за агенции",
     "login": "Вход",
     "register": "Регистрация",
     "privacy": "Поверителност",
     "terms": "Условия",
-    "copyright": "© {year} Nunvio. Всички права запазени."
+    "copyright": "© {year} Nunvio. Всички права запазени.",
+    "colSearch": "Търсене",
+    "flatsSale": "Апартаменти за продажба",
+    "housesSale": "Къщи за продажба",
+    "rent": "Под наем",
+    "prices": "Цени на имоти",
+    "colAgencies": "За агенции",
+    "connect": "Свързване на обяви",
+    "addListing": "Добави обява",
+    "colCompany": "Nunvio",
+    "contact": "Контакт"
   },
   "Partners": {
     "title": "Свързване за агенции за недвижими имоти",

@@ -15,6 +15,7 @@ import {
   Building2,
   Home,
   LandPlot,
+  Columns2,
   List,
   Map as MapIcon,
   SlidersHorizontal,
@@ -44,6 +45,10 @@ type InitialParams = Partial<{
   reduced: boolean;
   page: string;
 }>;
+
+type ViewMode = "list" | "split" | "map";
+const MIN_LIST_PCT = 30;
+const MAX_LIST_PCT = 75;
 
 export default function SearchLayout({
   properties,
@@ -78,7 +83,63 @@ export default function SearchLayout({
     }
   }, [locale]);
 
-  const [isMapOpen, setIsMapOpen] = useState(true);
+  /**
+   * Desktop view: list only, list + map side by side, or map only. Kept in
+   * the address (?view=list|map, shared links open the same way) and
+   * remembered for the next visit.
+   */
+  const [viewMode, setViewModeState] = useState<ViewMode>("split");
+  /** List width in % of the screen in the split view (draggable divider). */
+  const [listPct, setListPct] = useState(50);
+  const splitRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const fromUrl = new URLSearchParams(window.location.search).get("view");
+    let saved: string | null = null;
+    let savedPct: string | null = null;
+    try {
+      saved = localStorage.getItem("nv:view");
+      savedPct = localStorage.getItem("nv:listPct");
+    } catch {}
+    const v = fromUrl ?? saved;
+    if (v === "list" || v === "map" || v === "split") setViewModeState(v);
+    const pct = Number(savedPct);
+    if (pct >= MIN_LIST_PCT && pct <= MAX_LIST_PCT) setListPct(pct);
+  }, []);
+
+  const setViewMode = (v: ViewMode) => {
+    setViewModeState(v);
+    try {
+      localStorage.setItem("nv:view", v);
+    } catch {}
+    const url = new URL(window.location.href);
+    if (v === "split") url.searchParams.delete("view");
+    else url.searchParams.set("view", v);
+    window.history.replaceState(window.history.state, "", url.toString());
+  };
+
+  const startDividerDrag = (e: React.PointerEvent) => {
+    e.preventDefault();
+    const box = splitRef.current?.getBoundingClientRect();
+    if (!box) return;
+    let last = listPct;
+    const onMove = (ev: PointerEvent) => {
+      const pct = ((ev.clientX - box.left) / box.width) * 100;
+      last = Math.round(Math.min(MAX_LIST_PCT, Math.max(MIN_LIST_PCT, pct)));
+      setListPct(last);
+    };
+    const onUp = () => {
+      window.removeEventListener("pointermove", onMove);
+      window.removeEventListener("pointerup", onUp);
+      document.body.style.userSelect = "";
+      try {
+        localStorage.setItem("nv:listPct", String(last));
+      } catch {}
+    };
+    document.body.style.userSelect = "none";
+    window.addEventListener("pointermove", onMove);
+    window.addEventListener("pointerup", onUp);
+  };
   /** Phones show either the list or a full-screen map (toggle button at the bottom). */
   const [mobileMap, setMobileMap] = useState(false);
 
@@ -370,10 +431,12 @@ export default function SearchLayout({
     if (isNewBuild) params.set("isNewBuild", "true");
     if (reduced) params.set("reduced", "true");
     keepMapArea(params);
+    if (viewMode !== "split") params.set("view", viewMode);
     router.push(`/${locale}/properties?${params.toString()}`);
   };
 
-  const showMap = isMapOpen;
+  const showMap = viewMode !== "list";
+  const showList = viewMode !== "map";
 
   return (
     <div className="bg-white">
@@ -746,17 +809,35 @@ export default function SearchLayout({
             </button>
           </div>
 
-          {/* Right: map toggle pushed to edge */}
+          {/* Right: list / list + map / map */}
           <div className="ml-auto shrink-0 hidden lg:block">
-            <button
-              type="button"
-              onClick={() => setIsMapOpen((v) => !v)}
-              aria-label={showMap ? tSearch("mapHide") : tSearch("mapShow")}
-              className="h-11 lg:h-auto inline-flex items-center gap-2 rounded-xl border border-gray-200 bg-white px-3 lg:px-4 py-2.5 text-sm font-semibold text-gray-900 shadow-sm hover:bg-gray-50 transition-colors"
+            <div
+              role="group"
+              aria-label={tSearch("viewLabel")}
+              className="inline-flex rounded-xl border border-gray-200 bg-white p-1 shadow-sm"
             >
-              <MapIcon className="w-4 h-4" />
-              <span className="hidden sm:inline">{showMap ? tSearch("mapHide") : tSearch("mapShow")}</span>
-            </button>
+              {(
+                [
+                  ["list", List, tSearch("viewList")],
+                  ["split", Columns2, tSearch("viewSplit")],
+                  ["map", MapIcon, tSearch("viewMap")],
+                ] as const
+              ).map(([v, Icon, label]) => (
+                <button
+                  key={v}
+                  type="button"
+                  onClick={() => setViewMode(v)}
+                  aria-pressed={viewMode === v}
+                  title={label}
+                  className={`inline-flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold transition-colors ${
+                    viewMode === v ? "bg-gray-900 text-white" : "text-gray-700 hover:bg-gray-100"
+                  }`}
+                >
+                  <Icon className="h-4 w-4" aria-hidden />
+                  <span className="hidden 2xl:inline">{label}</span>
+                </button>
+              ))}
+            </div>
           </div>
           </div>
         </div>
@@ -1114,15 +1195,20 @@ export default function SearchLayout({
       )}
 
       {/* Split-screen area */}
-      <div className="relative h-[calc(100vh-140px)] overflow-hidden flex flex-col lg:flex-row">
+      <div
+        ref={splitRef}
+        style={{ ["--list-w" as string]: `${listPct}%` }}
+        className="relative h-[calc(100vh-140px)] lg:h-[calc(100vh-172px)] overflow-hidden flex flex-col lg:flex-row"
+      >
         {/* LEFT: List */}
         <div
-          className={`${mobileMap ? "hidden lg:block " : ""}${
-            showMap
-              ? "w-full lg:w-1/2 h-full overflow-y-auto p-4 md:p-6"
-              : "w-full h-full overflow-y-auto p-4 md:p-6 max-w-5xl mx-auto"
+          className={`${mobileMap ? "hidden " : ""}${
+            showList ? "lg:block" : "lg:hidden"
+          } w-full h-full overflow-y-auto p-4 md:p-6 ${
+            showMap ? "lg:w-[var(--list-w)] lg:shrink-0" : ""
           }`}
         >
+          <div className={showMap ? "" : "mx-auto max-w-7xl"}>
           <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
             <div>
               <h1 className="text-2xl md:text-3xl font-bold text-gray-950 tracking-tight">
@@ -1139,7 +1225,9 @@ export default function SearchLayout({
             <SaveSearchButton />
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {/* Card columns follow the list's width: 1 on phones, 2 in the
+              split view, 3–4 when the list has the whole screen. */}
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-[repeat(auto-fill,minmax(300px,1fr))]">
             {properties.map((property) => (
               <div
                 key={property.id}
@@ -1190,7 +1278,39 @@ export default function SearchLayout({
               </button>
             </div>
           )}
+          </div>
         </div>
+
+        {/* Draggable divider between list and map (split view only) */}
+        {viewMode === "split" && (
+          <div
+            role="separator"
+            aria-orientation="vertical"
+            aria-label={tSearch("viewResize")}
+            aria-valuenow={listPct}
+            aria-valuemin={MIN_LIST_PCT}
+            aria-valuemax={MAX_LIST_PCT}
+            tabIndex={0}
+            onPointerDown={startDividerDrag}
+            onKeyDown={(e) => {
+              const step = e.key === "ArrowLeft" ? -5 : e.key === "ArrowRight" ? 5 : 0;
+              if (!step) return;
+              e.preventDefault();
+              const next = Math.min(MAX_LIST_PCT, Math.max(MIN_LIST_PCT, listPct + step));
+              setListPct(next);
+              try {
+                localStorage.setItem("nv:listPct", String(next));
+              } catch {}
+            }}
+            className="group relative z-10 hidden w-0 cursor-col-resize lg:block"
+          >
+            <div className="absolute inset-y-0 -left-1.5 w-3" />
+            <div className="absolute inset-y-0 left-0 w-px bg-gray-200 group-hover:bg-gray-400" />
+            <div className="absolute top-1/2 -left-2 flex h-10 w-4 -translate-y-1/2 items-center justify-center rounded-full border border-gray-300 bg-white shadow-sm group-hover:border-gray-500">
+              <div className="h-5 w-0.5 rounded bg-gray-400" />
+            </div>
+          </div>
+        )}
 
         {/* RIGHT: Map */}
         {(showMap || mobileMap) && (
@@ -1199,7 +1319,7 @@ export default function SearchLayout({
               mobileMap
                 ? "fixed inset-x-0 top-16 bottom-0 z-[650] pb-16 lg:static lg:z-0 lg:pb-0"
                 : "hidden relative z-0"
-            } ${showMap ? "lg:block" : "lg:hidden"} w-full lg:w-1/2 lg:h-full overflow-hidden lg:border-l border-gray-200 bg-white`}
+            } ${showMap ? "lg:block" : "lg:hidden"} w-full lg:flex-1 lg:min-w-0 lg:h-full overflow-hidden bg-white`}
           >
             <div className="h-full w-full">
               <MapSearch
@@ -1207,6 +1327,17 @@ export default function SearchLayout({
                 fallback={properties as unknown as Array<{ latitude: number | null; longitude: number | null }>}
               />
             </div>
+            {/* Map-only view: one tap back to the listings in this area */}
+            {viewMode === "map" && (
+              <button
+                type="button"
+                onClick={() => setViewMode("split")}
+                className="absolute bottom-6 left-1/2 z-[600] hidden -translate-x-1/2 items-center gap-2 rounded-full bg-gray-900 px-5 py-3 text-sm font-semibold text-white shadow-lg hover:bg-gray-800 lg:inline-flex"
+              >
+                <List className="h-4 w-4" aria-hidden />
+                {tSearch("viewListCount", { count: pagination?.total ?? properties.length })}
+              </button>
+            )}
           </div>
         )}
 

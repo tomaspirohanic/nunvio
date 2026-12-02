@@ -113,7 +113,13 @@
     "typeLandCommercial": "Comercial",
     "typeLandGarden": "Grădini",
     "onlyReduced": "Doar preț redus",
-    "listShow": "Afișează lista"
+    "listShow": "Afișează lista",
+    "viewLabel": "Vizualizare",
+    "viewList": "Listă",
+    "viewSplit": "Listă + hartă",
+    "viewMap": "Hartă",
+    "viewResize": "Redimensionați lista și harta",
+    "viewListCount": "Listă ({count})"
   },
   "Properties": {
     "title": "Proprietăți",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Proprietăți imobiliare peste granițe, în toată Europa.",
     "properties": "Proprietăți",
-    "partners": "Parteneri / XML",
+    "partners": "Conectare agenții",
     "login": "Autentificare",
     "register": "Înregistrare",
     "privacy": "Confidențialitate",
     "terms": "Termeni",
-    "copyright": "© {year} Nunvio. Toate drepturile rezervate."
+    "copyright": "© {year} Nunvio. Toate drepturile rezervate.",
+    "colSearch": "Căutare",
+    "flatsSale": "Apartamente de vânzare",
+    "housesSale": "Case de vânzare",
+    "rent": "Închiriere",
+    "prices": "Prețuri imobiliare",
+    "colAgencies": "Pentru agenții",
+    "connect": "Conectați anunțurile",
+    "addListing": "Adăugați un anunț",
+    "colCompany": "Nunvio",
+    "contact": "Contact"
   },
   "Partners": {
     "title": "Conectare pentru agenții imobiliare",

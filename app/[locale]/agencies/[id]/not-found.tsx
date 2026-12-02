@@ -13,7 +13,7 @@ export default function AgencyNotFound() {
       <p className="mt-2 text-sm text-gray-500">{t("agencyBody")}</p>
       <Link
         href="/properties"
-        className="mt-6 rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white hover:bg-blue-700"
+        className="mt-6 rounded-lg bg-red-600 px-4 py-2 text-sm font-semibold text-white hover:bg-red-700"
       >
         {t("browseAll")}
       </Link>

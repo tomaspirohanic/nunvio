@@ -13,7 +13,7 @@ export default async function NotFound() {
       </p>
       <Link
         href="/dashboard/agency/team"
-        className="inline-block px-6 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition-colors"
+        className="inline-block px-6 py-2 bg-red-600 text-white rounded-md hover:bg-red-700 transition-colors"
       >
         {tAgency("agencyAlreadyExistsCta")}
       </Link>

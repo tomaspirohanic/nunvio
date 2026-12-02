@@ -113,7 +113,13 @@
     "typeLandCommercial": "Επαγγελματικό",
     "typeLandGarden": "Κήποι",
     "onlyReduced": "Μόνο με μειωμένη τιμή",
-    "listShow": "Εμφάνιση λίστας"
+    "listShow": "Εμφάνιση λίστας",
+    "viewLabel": "Προβολή",
+    "viewList": "Λίστα",
+    "viewSplit": "Λίστα + χάρτης",
+    "viewMap": "Χάρτης",
+    "viewResize": "Αλλαγή πλάτους λίστας και χάρτη",
+    "viewListCount": "Λίστα ({count})"
   },
   "Properties": {
     "title": "Ακίνητα",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Διασυνοριακή αναζήτηση ακινήτων σε όλη την Ευρώπη.",
     "properties": "Ακίνητα",
-    "partners": "Συνεργάτες / XML",
+    "partners": "Σύνδεση μεσιτών",
     "login": "Σύνδεση",
     "register": "Εγγραφή",
     "privacy": "Απόρρητο",
     "terms": "Όροι",
-    "copyright": "© {year} Nunvio. Με την επιφύλαξη παντός δικαιώματος."
+    "copyright": "© {year} Nunvio. Με την επιφύλαξη παντός δικαιώματος.",
+    "colSearch": "Αναζήτηση",
+    "flatsSale": "Διαμερίσματα προς πώληση",
+    "housesSale": "Σπίτια προς πώληση",
+    "rent": "Ενοικίαση",
+    "prices": "Τιμές ακινήτων",
+    "colAgencies": "Για μεσίτες",
+    "connect": "Σύνδεση αγγελιών",
+    "addListing": "Προσθήκη αγγελίας",
+    "colCompany": "Nunvio",
+    "contact": "Επικοινωνία"
   },
   "Partners": {
     "title": "Σύνδεση για μεσιτικά γραφεία",

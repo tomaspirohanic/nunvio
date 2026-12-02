@@ -113,7 +113,13 @@
     "typeLandCommercial": "Kummerċjali",
     "typeLandGarden": "Ġonna",
     "onlyReduced": "Prezz imnaqqas biss",
-    "listShow": "Uri l-lista"
+    "listShow": "Uri l-lista",
+    "viewLabel": "Veduta",
+    "viewList": "Lista",
+    "viewSplit": "Lista + mappa",
+    "viewMap": "Mappa",
+    "viewResize": "Ibdel il-wisa' tal-lista u l-mappa",
+    "viewListCount": "Lista ({count})"
   },
   "Properties": {
     "title": "Proprjetajiet",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Sib proprjetà lil hinn mill-fruntieri madwar l-Ewropa kollha.",
     "properties": "Proprjetajiet",
-    "partners": "Sħab / XML",
+    "partners": "Konnessjoni aġenziji",
     "login": "Idħol",
     "register": "Irreġistra",
     "privacy": "Privatezza",
     "terms": "Termini",
-    "copyright": "© {year} Nunvio. Id-drittijiet kollha riżervati."
+    "copyright": "© {year} Nunvio. Id-drittijiet kollha riżervati.",
+    "colSearch": "Fittex",
+    "flatsSale": "Appartamenti għall-bejgħ",
+    "housesSale": "Djar għall-bejgħ",
+    "rent": "Kiri",
+    "prices": "Prezzijiet tal-propjetà",
+    "colAgencies": "Għall-aġenziji",
+    "connect": "Qabbad ir-reklami",
+    "addListing": "Żid reklam",
+    "colCompany": "Nunvio",
+    "contact": "Kuntatt"
   },
   "Partners": {
     "title": "Konnessjoni għall-aġenziji tal-propjetà",

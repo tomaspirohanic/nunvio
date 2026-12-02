@@ -131,13 +131,13 @@ export default function PropertyDetailMap({
         }
         .price-pill-marker.zillow-style-pill {
           background: white;
-          border: 2px solid #3b82f6;
+          border: 2px solid #dc2626;
           border-radius: 9999px;
           padding: 6px 16px;
           box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2), 0 1px 3px rgba(0, 0, 0, 0.1);
           font-weight: 700;
           font-size: 13px;
-          color: #1e40af;
+          color: #991b1b;
           white-space: nowrap;
           cursor: pointer;
           transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
@@ -148,11 +148,11 @@ export default function PropertyDetailMap({
           font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
         }
         .price-pill-marker.zillow-style-pill:hover {
-          background: #3b82f6;
+          background: #dc2626;
           color: white;
           transform: scale(1.08);
-          box-shadow: 0 4px 16px rgba(59, 130, 246, 0.5), 0 2px 6px rgba(0, 0, 0, 0.15);
-          border-color: #2563eb;
+          box-shadow: 0 4px 16px rgba(220, 38, 38, 0.4), 0 2px 6px rgba(0, 0, 0, 0.15);
+          border-color: #b91c1c;
         }
         .price-pill-text {
           font-family: inherit;
@@ -185,8 +185,8 @@ export default function PropertyDetailMap({
                 center={[latitude, longitude]}
                 radius={500} // 500 meters radius
                 pathOptions={{
-                  color: "#3b82f6",
-                  fillColor: "#3b82f6",
+                  color: "#dc2626",
+                  fillColor: "#dc2626",
                   fillOpacity: 0.2,
                   weight: 2,
                 }}
@@ -195,8 +195,8 @@ export default function PropertyDetailMap({
                 center={[latitude, longitude]}
                 radius={100} // Inner circle for better visibility
                 pathOptions={{
-                  color: "#3b82f6",
-                  fillColor: "#3b82f6",
+                  color: "#dc2626",
+                  fillColor: "#dc2626",
                   fillOpacity: 0.1,
                   weight: 1,
                 }}

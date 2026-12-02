@@ -113,7 +113,13 @@
     "typeLandCommercial": "Comercial",
     "typeLandGarden": "Jardines",
     "onlyReduced": "Solo precio rebajado",
-    "listShow": "Ver lista"
+    "listShow": "Ver lista",
+    "viewLabel": "Vista",
+    "viewList": "Lista",
+    "viewSplit": "Lista + mapa",
+    "viewMap": "Mapa",
+    "viewResize": "Cambiar el ancho de la lista y el mapa",
+    "viewListCount": "Lista ({count})"
   },
   "Properties": {
     "title": "Propiedades",
@@ -413,12 +419,22 @@
   "Footer": {
     "tagline": "Búsqueda de inmuebles en toda Europa.",
     "properties": "Inmuebles",
-    "partners": "Socios / XML",
+    "partners": "Conexión inmobiliarias",
     "login": "Iniciar sesión",
     "register": "Registrarse",
     "privacy": "Privacidad",
     "terms": "Condiciones",
-    "copyright": "© {year} Nunvio. Todos los derechos reservados."
+    "copyright": "© {year} Nunvio. Todos los derechos reservados.",
+    "colSearch": "Buscar",
+    "flatsSale": "Pisos en venta",
+    "housesSale": "Casas en venta",
+    "rent": "Alquiler",
+    "prices": "Precios de la vivienda",
+    "colAgencies": "Para inmobiliarias",
+    "connect": "Conectar anuncios",
+    "addListing": "Publicar anuncio",
+    "colCompany": "Nunvio",
+    "contact": "Contacto"
   },
   "Partners": {
     "title": "Conexión para inmobiliarias",

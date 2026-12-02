@@ -113,7 +113,13 @@
     "typeLandCommercial": "Komerczeme",
     "typeLandGarden": "Dārzi",
     "onlyReduced": "Tikai samazināta cena",
-    "listShow": "Rādīt sarakstu"
+    "listShow": "Rādīt sarakstu",
+    "viewLabel": "Skats",
+    "viewList": "Saraksts",
+    "viewSplit": "Saraksts + karte",
+    "viewMap": "Karte",
+    "viewResize": "Mainīt saraksta un kartes platumu",
+    "viewListCount": "Saraksts ({count})"
   },
   "Properties": {
     "title": "Īpašumi",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Pārrobežu nekustamo īpašumu meklēšana visā Eiropā.",
     "properties": "Īpašumi",
-    "partners": "Partneri / XML",
+    "partners": "Aģentūru pieslēgšana",
     "login": "Pieteikties",
     "register": "Reģistrēties",
     "privacy": "Privātums",
     "terms": "Noteikumi",
-    "copyright": "© {year} Nunvio. Visas tiesības aizsargātas."
+    "copyright": "© {year} Nunvio. Visas tiesības aizsargātas.",
+    "colSearch": "Meklēt",
+    "flatsSale": "Dzīvokļi pārdošanā",
+    "housesSale": "Mājas pārdošanā",
+    "rent": "Īre",
+    "prices": "Īpašumu cenas",
+    "colAgencies": "Aģentūrām",
+    "connect": "Sludinājumu pieslēgšana",
+    "addListing": "Pievienot sludinājumu",
+    "colCompany": "Nunvio",
+    "contact": "Kontakti"
   },
   "Partners": {
     "title": "Pieslēgšanās nekustamo īpašumu aģentūrām",
