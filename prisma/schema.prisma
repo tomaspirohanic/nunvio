@@ -193,6 +193,11 @@ model Property {
   /// 3D virtual walk-through link (Matterport, Kuula…)
   virtualTourUrl String?
 
+  /// Detail page views (one per visitor session)
+  viewCount  Int @default(0)
+  /// Interest score for "most popular": +1 per view, +20 per inquiry
+  popularity Int @default(0)
+
   externalId       String?
   /// Hash of the imported feed payload (content). Unchanged hash = skip the DB write.
   sourceHash       String?
@@ -247,6 +252,8 @@ model Property {
   @@index([agencyId, lastSeenInFeedAt])
   // Saved-search alerts use the existing [status, createdAt] index for new listings
   @@index([status, priceChangedAt])
+  // Home page "most popular" fallback
+  @@index([status, popularity(sort: Desc)])
   // Trigram indexes: make ILIKE '%x%' (Prisma `contains` + mode insensitive) use an index
   @@index([city(ops: raw("gin_trgm_ops"))], type: Gin, map: "Property_city_trgm_idx")
   @@index([country(ops: raw("gin_trgm_ops"))], type: Gin, map: "Property_country_trgm_idx")

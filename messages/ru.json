@@ -143,7 +143,8 @@
     "perMonth": "/месяц",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Видео",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Премиум"
   },
   "ContactBox": {
     "priceLabel": "Цена",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Премиум-недвижимость",
     "latestTitle": "Новейшие объекты",
-    "showAll": "Показать все"
+    "showAll": "Показать все",
+    "popularTitle": "Самые популярные объекты"
   },
   "DashboardProperties": {
     "title": "Мои объекты",
@@ -800,7 +802,9 @@
     "loan": "Кредит",
     "ownFunds": "Собственные средства",
     "totalInterest": "Всего процентов",
-    "disclaimer": "Ориентировочный расчёт по типичным рыночным ставкам. Предложение вашего банка может отличаться."
+    "disclaimer": "Ориентировочный расчёт по типичным рыночным ставкам. Предложение вашего банка может отличаться.",
+    "propertyPrice": "Цена объекта",
+    "searchUpTo": "Показать объекты до {price}"
   },
   "Nearby": {
     "title": "Рядом",

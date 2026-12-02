@@ -143,7 +143,8 @@
     "perMonth": "/mēnesī",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Video",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Premium"
   },
   "ContactBox": {
     "priceLabel": "Cena",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Premium īpašumi",
     "latestTitle": "Jaunākie īpašumi",
-    "showAll": "Rādīt visus"
+    "showAll": "Rādīt visus",
+    "popularTitle": "Populārākie īpašumi"
   },
   "DashboardProperties": {
     "title": "Mani īpašumi",
@@ -800,7 +802,9 @@
     "loan": "Kredīts",
     "ownFunds": "Pašu līdzekļi",
     "totalInterest": "Procenti kopā",
-    "disclaimer": "Aptuvens aprēķins ar tipiskām tirgus likmēm. Jūsu bankas piedāvājums var atšķirties."
+    "disclaimer": "Aptuvens aprēķins ar tipiskām tirgus likmēm. Jūsu bankas piedāvājums var atšķirties.",
+    "propertyPrice": "Īpašuma cena",
+    "searchUpTo": "Rādīt īpašumus līdz {price}"
   },
   "Nearby": {
     "title": "Apkārtne",

@@ -143,7 +143,8 @@
     "perMonth": "/xahar",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Vidjo",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Premium"
   },
   "ContactBox": {
     "priceLabel": "Prezz",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Proprjetajiet premium",
     "latestTitle": "L-aħħar proprjetajiet",
-    "showAll": "Uri kollox"
+    "showAll": "Uri kollox",
+    "popularTitle": "L-aktar proprjetajiet popolari"
   },
   "DashboardProperties": {
     "title": "Il-proprjetajiet tiegħi",
@@ -800,7 +802,9 @@
     "loan": "Self",
     "ownFunds": "Fondi tiegħek",
     "totalInterest": "Imgħax totali",
-    "disclaimer": "Kalkolu indikattiv b'rati tipiċi tas-suq. L-offerta tal-bank tiegħek tista' tkun differenti."
+    "disclaimer": "Kalkolu indikattiv b'rati tipiċi tas-suq. L-offerta tal-bank tiegħek tista' tkun differenti.",
+    "propertyPrice": "Prezz tal-proprjetà",
+    "searchUpTo": "Uri proprjetajiet sa {price}"
   },
   "Nearby": {
     "title": "Fil-qrib",

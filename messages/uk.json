@@ -143,7 +143,8 @@
     "perMonth": "/місяць",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Відео",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Преміум"
   },
   "ContactBox": {
     "priceLabel": "Ціна",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Преміум-нерухомість",
     "latestTitle": "Найновіша нерухомість",
-    "showAll": "Показати всі"
+    "showAll": "Показати всі",
+    "popularTitle": "Найпопулярніші об’єкти"
   },
   "DashboardProperties": {
     "title": "Мої об'єкти",
@@ -800,7 +802,9 @@
     "loan": "Кредит",
     "ownFunds": "Власні кошти",
     "totalInterest": "Усього відсотків",
-    "disclaimer": "Орієнтовний розрахунок за типовими ринковими ставками. Пропозиція вашого банку може відрізнятися."
+    "disclaimer": "Орієнтовний розрахунок за типовими ринковими ставками. Пропозиція вашого банку може відрізнятися.",
+    "propertyPrice": "Ціна об’єкта",
+    "searchUpTo": "Показати об’єкти до {price}"
   },
   "Nearby": {
     "title": "Поруч",

@@ -143,7 +143,8 @@
     "perMonth": "/месец",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Видео",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Премиум"
   },
   "ContactBox": {
     "priceLabel": "Цена",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Премиум имоти",
     "latestTitle": "Най-нови имоти",
-    "showAll": "Виж всички"
+    "showAll": "Виж всички",
+    "popularTitle": "Най-популярни имоти"
   },
   "DashboardProperties": {
     "title": "Моите имоти",
@@ -800,7 +802,9 @@
     "loan": "Кредит",
     "ownFunds": "Собствени средства",
     "totalInterest": "Обща лихва",
-    "disclaimer": "Ориентировъчно изчисление с типични пазарни лихви. Офертата на банката може да се различава."
+    "disclaimer": "Ориентировъчно изчисление с типични пазарни лихви. Офертата на банката може да се различава.",
+    "propertyPrice": "Цена на имота",
+    "searchUpTo": "Покажи имоти до {price}"
   },
   "Nearby": {
     "title": "Наблизо",

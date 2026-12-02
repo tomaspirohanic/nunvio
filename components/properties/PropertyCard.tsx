@@ -55,26 +55,14 @@ function getPromotionBadge(
 
   if (!isPromotionActive) return null;
 
-  switch (promotionLevel) {
-    case PromotionLevel.BRONZE:
-      return {
-        className: "bg-orange-100 text-orange-800 border border-orange-300",
-        label: "BRONZE",
-      };
-    case PromotionLevel.SILVER:
-      return {
-        className: "bg-slate-200 text-slate-800 border border-slate-400",
-        label: "SILVER",
-      };
-    case PromotionLevel.GOLD:
-      return {
-        className:
-          "bg-yellow-400 text-yellow-900 shadow-md border border-yellow-500",
-        label: "GOLD",
-      };
-    default:
-      return null;
-  }
+  // One localized "Premium" badge; higher levels only look stronger.
+  const className =
+    promotionLevel === PromotionLevel.GOLD
+      ? "bg-amber-400 text-amber-950 shadow-md"
+      : promotionLevel === PromotionLevel.SILVER
+        ? "bg-amber-300 text-amber-950 shadow"
+        : "bg-amber-200 text-amber-950";
+  return { className };
 }
 
 export default function PropertyCard({
@@ -115,18 +103,8 @@ export default function PropertyCard({
     return () => clearInterval(interval);
   }, []);
 
-  const featuredUntilDate = property.featuredUntil
-    ? new Date(property.featuredUntil)
-    : null;
 
-  const isPromotionActive =
-    !!featuredUntilDate &&
-    !isNaN(featuredUntilDate.getTime()) &&
-    featuredUntilDate > new Date();
 
-  const statusLabel = isPromotionActive
-    ? t("statusActive")
-    : null;
 
   const promotionBadge = getPromotionBadge(
     property.promotionLevel,
@@ -209,7 +187,7 @@ export default function PropertyCard({
             <div
               className={`px-3 py-1 text-xs font-bold uppercase rounded ${promotionBadge.className}`}
             >
-              {promotionBadge.label}
+              {t("badgePremium")}
             </div>
           </div>
         )}
@@ -237,9 +215,6 @@ export default function PropertyCard({
         </div>
         {formattedPreviousPrice && dropPercent >= 1 && (
           <div className="text-sm text-gray-400 line-through">{formattedPreviousPrice}</div>
-        )}
-        {statusLabel && (
-          <div className="mt-1 text-sm font-bold text-green-600">{statusLabel}</div>
         )}
 
         <div className="mt-2 line-clamp-1 text-base font-semibold text-gray-900">

@@ -143,7 +143,8 @@
     "perMonth": "/月",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "動画",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "プレミアム"
   },
   "ContactBox": {
     "priceLabel": "価格",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "プレミアム物件",
     "latestTitle": "新着物件",
-    "showAll": "すべて表示"
+    "showAll": "すべて表示",
+    "popularTitle": "人気の物件"
   },
   "DashboardProperties": {
     "title": "マイ物件",
@@ -800,7 +802,9 @@
     "loan": "借入額",
     "ownFunds": "自己資金",
     "totalInterest": "利息総額",
-    "disclaimer": "一般的な市場金利による概算です。実際の銀行の条件とは異なる場合があります。"
+    "disclaimer": "一般的な市場金利による概算です。実際の銀行の条件とは異なる場合があります。",
+    "propertyPrice": "物件価格",
+    "searchUpTo": "{price}までの物件を表示"
   },
   "Nearby": {
     "title": "周辺環境",

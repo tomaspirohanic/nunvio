@@ -143,7 +143,8 @@
     "perMonth": "/hó",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Videó",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Prémium"
   },
   "ContactBox": {
     "priceLabel": "Ár",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Prémium ingatlanok",
     "latestTitle": "Legújabb ingatlanok",
-    "showAll": "Összes megtekintése"
+    "showAll": "Összes megtekintése",
+    "popularTitle": "Legnépszerűbb ingatlanok"
   },
   "DashboardProperties": {
     "title": "Saját ingatlanok",
@@ -800,7 +802,9 @@
     "loan": "Hitel",
     "ownFunds": "Saját forrás",
     "totalInterest": "Összes kamat",
-    "disclaimer": "Tájékoztató számítás jellemző piaci kamatokkal. Bankja ajánlata eltérhet."
+    "disclaimer": "Tájékoztató számítás jellemző piaci kamatokkal. Bankja ajánlata eltérhet.",
+    "propertyPrice": "Ingatlan ára",
+    "searchUpTo": "Ingatlanok {price} összegig"
   },
   "Nearby": {
     "title": "A környéken",

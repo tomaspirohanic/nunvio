@@ -143,7 +143,8 @@
     "perMonth": "/md.",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Video",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Premium"
   },
   "ContactBox": {
     "priceLabel": "Pris",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Premiumboliger",
     "latestTitle": "Nyeste boliger",
-    "showAll": "Vis alle"
+    "showAll": "Vis alle",
+    "popularTitle": "Mest populære boliger"
   },
   "DashboardProperties": {
     "title": "Mine boliger",
@@ -800,7 +802,9 @@
     "loan": "Lån",
     "ownFunds": "Egne midler",
     "totalInterest": "Samlet rente",
-    "disclaimer": "Vejledende beregning med typiske markedsrenter. Din banks tilbud kan afvige."
+    "disclaimer": "Vejledende beregning med typiske markedsrenter. Din banks tilbud kan afvige.",
+    "propertyPrice": "Boligens pris",
+    "searchUpTo": "Vis boliger op til {price}"
   },
   "Nearby": {
     "title": "I nærheden",

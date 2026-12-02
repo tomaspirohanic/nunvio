@@ -55,6 +55,10 @@ export async function submitPropertyInquiry(input: {
       locale,
     },
   });
+  // A message counts much more than a view for "most popular".
+  await prisma.property
+    .update({ where: { id: property.id }, data: { popularity: { increment: 20 } } })
+    .catch(() => {});
 
   const recipientEmail =
     property.agency?.email?.trim() ||
