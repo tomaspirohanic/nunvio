@@ -113,7 +113,13 @@
     "typeLandCommercial": "Commercial",
     "typeLandGarden": "Gardens",
     "onlyReduced": "Only reduced price",
-    "listShow": "Show list"
+    "listShow": "Show list",
+    "viewLabel": "View",
+    "viewList": "List",
+    "viewSplit": "List + map",
+    "viewMap": "Map",
+    "viewResize": "Resize list and map",
+    "viewListCount": "List ({count})"
   },
   "Properties": {
     "title": "Properties",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Cross-border real estate discovery across Europe.",
     "properties": "Properties",
-    "partners": "Partners / XML",
+    "partners": "Agency integration",
     "login": "Sign in",
     "register": "Register",
     "privacy": "Privacy",
     "terms": "Terms",
-    "copyright": "© {year} Nunvio. All rights reserved."
+    "copyright": "© {year} Nunvio. All rights reserved.",
+    "colSearch": "Search",
+    "flatsSale": "Flats for sale",
+    "housesSale": "Houses for sale",
+    "rent": "For rent",
+    "prices": "Property prices",
+    "colAgencies": "For agencies",
+    "connect": "Connect your listings",
+    "addListing": "Add a listing",
+    "colCompany": "Nunvio",
+    "contact": "Contact"
   },
   "Partners": {
     "title": "Connect your agency",

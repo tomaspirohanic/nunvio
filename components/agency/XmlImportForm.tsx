@@ -123,7 +123,7 @@ export default function XmlImportForm({ processXmlImport }: XmlImportFormProps) 
         <button
           type="submit"
           disabled={isProcessing || !selectedFile}
-          className="flex w-full items-center justify-center gap-2 rounded-md bg-blue-600 px-6 py-3 font-medium text-white transition-colors hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-50"
+          className="flex w-full items-center justify-center gap-2 rounded-md bg-red-600 px-6 py-3 font-medium text-white transition-colors hover:bg-red-700 disabled:cursor-not-allowed disabled:opacity-50"
         >
           {isProcessing ? (
             <>

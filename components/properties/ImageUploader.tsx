@@ -346,7 +346,7 @@ export default function ImageUploader({
         </div>
 
         {busy && (
-          <span className="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-blue-600/90 px-2.5 py-1 text-xs font-medium text-white">
+          <span className="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full bg-red-600/90 px-2.5 py-1 text-xs font-medium text-white">
             <span className="h-3 w-3 animate-spin rounded-full border-2 border-white/60 border-t-transparent" />
             {tu("working")}
           </span>
@@ -501,7 +501,7 @@ function SortableImageCard(props: {
       className="group relative overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm"
     >
       {isCover && (
-        <span className="absolute left-2 top-2 z-10 rounded-full bg-blue-600 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white">
+        <span className="absolute left-2 top-2 z-10 rounded-full bg-red-600 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white">
           {tu("cover")}
         </span>
       )}

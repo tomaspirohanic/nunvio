@@ -21,7 +21,7 @@ export default function AuthButtons() {
       <div className="flex flex-col items-center gap-3 sm:flex-row">
         <Link
           href="/dashboard"
-          className="inline-flex items-center justify-center rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700"
+          className="inline-flex items-center justify-center rounded-lg bg-red-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-red-700"
         >
           {t("goToDashboard")}
         </Link>
@@ -40,7 +40,7 @@ export default function AuthButtons() {
     <div className="flex flex-col items-center gap-3 sm:flex-row">
       <Link
         href="/login"
-        className="inline-flex items-center justify-center rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-blue-700"
+        className="inline-flex items-center justify-center rounded-lg bg-red-600 px-5 py-2.5 text-sm font-semibold text-white hover:bg-red-700"
       >
         {tNav("login")}
       </Link>

@@ -113,7 +113,13 @@
     "typeLandCommercial": "Komercyjne",
     "typeLandGarden": "Ogrody",
     "onlyReduced": "Tylko obniżona cena",
-    "listShow": "Pokaż listę"
+    "listShow": "Pokaż listę",
+    "viewLabel": "Widok",
+    "viewList": "Lista",
+    "viewSplit": "Lista + mapa",
+    "viewMap": "Mapa",
+    "viewResize": "Zmień szerokość listy i mapy",
+    "viewListCount": "Lista ({count})"
   },
   "Properties": {
     "title": "Nieruchomości",
@@ -405,7 +411,17 @@
     "privacy": "Prywatność",
     "terms": "Regulamin",
     "copyright": "© {year} Nunvio. Wszelkie prawa zastrzeżone.",
-    "partners": "Partnerzy / XML"
+    "partners": "Integracja dla biur",
+    "colSearch": "Szukaj",
+    "flatsSale": "Mieszkania na sprzedaż",
+    "housesSale": "Domy na sprzedaż",
+    "rent": "Wynajem",
+    "prices": "Ceny nieruchomości",
+    "colAgencies": "Dla biur nieruchomości",
+    "connect": "Integracja ogłoszeń",
+    "addListing": "Dodaj ogłoszenie",
+    "colCompany": "Nunvio",
+    "contact": "Kontakt"
   },
   "Privacy": {
     "title": "Polityka prywatności",

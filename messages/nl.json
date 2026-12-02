@@ -113,7 +113,13 @@
     "typeLandCommercial": "Bedrijfsgrond",
     "typeLandGarden": "Tuinen",
     "onlyReduced": "Alleen verlaagde prijs",
-    "listShow": "Lijst tonen"
+    "listShow": "Lijst tonen",
+    "viewLabel": "Weergave",
+    "viewList": "Lijst",
+    "viewSplit": "Lijst + kaart",
+    "viewMap": "Kaart",
+    "viewResize": "Breedte van lijst en kaart aanpassen",
+    "viewListCount": "Lijst ({count})"
   },
   "Properties": {
     "title": "Woningen",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Woningen zoeken in heel Europa.",
     "properties": "Woningen",
-    "partners": "Partners / XML",
+    "partners": "Koppeling makelaars",
     "login": "Inloggen",
     "register": "Registreren",
     "privacy": "Privacy",
     "terms": "Voorwaarden",
-    "copyright": "© {year} Nunvio. Alle rechten voorbehouden."
+    "copyright": "© {year} Nunvio. Alle rechten voorbehouden.",
+    "colSearch": "Zoeken",
+    "flatsSale": "Appartementen te koop",
+    "housesSale": "Huizen te koop",
+    "rent": "Huur",
+    "prices": "Woningprijzen",
+    "colAgencies": "Voor makelaars",
+    "connect": "Advertenties koppelen",
+    "addListing": "Advertentie plaatsen",
+    "colCompany": "Nunvio",
+    "contact": "Contact"
   },
   "Partners": {
     "title": "Koppeling voor makelaars",

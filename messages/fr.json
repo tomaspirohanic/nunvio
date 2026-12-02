@@ -113,7 +113,13 @@
     "typeLandCommercial": "Commercial",
     "typeLandGarden": "Jardins",
     "onlyReduced": "Prix baissés uniquement",
-    "listShow": "Afficher la liste"
+    "listShow": "Afficher la liste",
+    "viewLabel": "Affichage",
+    "viewList": "Liste",
+    "viewSplit": "Liste + carte",
+    "viewMap": "Carte",
+    "viewResize": "Redimensionner la liste et la carte",
+    "viewListCount": "Liste ({count})"
   },
   "Properties": {
     "title": "Biens",
@@ -405,7 +411,17 @@
     "privacy": "Confidentialité",
     "terms": "Conditions",
     "copyright": "© {year} Nunvio. Tous droits réservés.",
-    "partners": "Partenaires / XML"
+    "partners": "Connexion agences",
+    "colSearch": "Rechercher",
+    "flatsSale": "Appartements à vendre",
+    "housesSale": "Maisons à vendre",
+    "rent": "Location",
+    "prices": "Prix de l'immobilier",
+    "colAgencies": "Pour les agences",
+    "connect": "Connecter vos annonces",
+    "addListing": "Publier une annonce",
+    "colCompany": "Nunvio",
+    "contact": "Contact"
   },
   "Privacy": {
     "title": "Politique de confidentialité",

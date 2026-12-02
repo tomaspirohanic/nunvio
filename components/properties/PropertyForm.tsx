@@ -101,7 +101,7 @@ export default function PropertyForm({
   }, [initialImages]);
 
   const inputClass =
-    "w-full px-3 py-2 border border-gray-300 rounded-md bg-white text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500";
+    "w-full px-3 py-2 border border-gray-300 rounded-md bg-white text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-red-500";
 
   // Auto-geocoding when address is typed manually (not from autocomplete pick).
   useEffect(() => {
@@ -380,7 +380,7 @@ export default function PropertyForm({
           name="showOnMap"
           checked={showOnMap}
           onChange={(e) => setShowOnMap(e.target.checked)}
-          className="w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500"
+          className="w-4 h-4 text-blue-600 border-gray-300 rounded focus:ring-red-500"
         />
         <label htmlFor="showOnMap" className="text-sm text-gray-700 cursor-pointer">
           {tPropertyForm("showExactLocationPublicMapLabel")}
@@ -487,7 +487,7 @@ export default function PropertyForm({
         <button
           type="submit"
           disabled={isSubmitting}
-          className="flex-1 bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+          className="flex-1 bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
         >
           {isSubmitting ? tPropertyForm("savingText") : submitLabel}
         </button>

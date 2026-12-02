@@ -113,7 +113,13 @@
     "typeLandCommercial": "Komercinis",
     "typeLandGarden": "Sodai",
     "onlyReduced": "Tik sumažinta kaina",
-    "listShow": "Rodyti sąrašą"
+    "listShow": "Rodyti sąrašą",
+    "viewLabel": "Rodinys",
+    "viewList": "Sąrašas",
+    "viewSplit": "Sąrašas + žemėlapis",
+    "viewMap": "Žemėlapis",
+    "viewResize": "Keisti sąrašo ir žemėlapio plotį",
+    "viewListCount": "Sąrašas ({count})"
   },
   "Properties": {
     "title": "Nekilnojamasis turtas",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Nekilnojamojo turto paieška be sienų visoje Europoje.",
     "properties": "Nekilnojamasis turtas",
-    "partners": "Partneriai / XML",
+    "partners": "Agentūrų prijungimas",
     "login": "Prisijungti",
     "register": "Registruotis",
     "privacy": "Privatumas",
     "terms": "Sąlygos",
-    "copyright": "© {year} Nunvio. Visos teisės saugomos."
+    "copyright": "© {year} Nunvio. Visos teisės saugomos.",
+    "colSearch": "Paieška",
+    "flatsSale": "Parduodami butai",
+    "housesSale": "Parduodami namai",
+    "rent": "Nuoma",
+    "prices": "NT kainos",
+    "colAgencies": "Agentūroms",
+    "connect": "Skelbimų prijungimas",
+    "addListing": "Įdėti skelbimą",
+    "colCompany": "Nunvio",
+    "contact": "Kontaktai"
   },
   "Partners": {
     "title": "Prisijungimas nekilnojamojo turto agentūroms",

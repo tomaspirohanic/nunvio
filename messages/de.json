@@ -112,7 +112,13 @@
     "mapHide": "Karte ausblenden",
     "mapShow": "Karte anzeigen",
     "onlyReduced": "Nur reduzierte Preise",
-    "listShow": "Liste anzeigen"
+    "listShow": "Liste anzeigen",
+    "viewLabel": "Ansicht",
+    "viewList": "Liste",
+    "viewSplit": "Liste + Karte",
+    "viewMap": "Karte",
+    "viewResize": "Breite von Liste und Karte ändern",
+    "viewListCount": "Liste ({count})"
   },
   "Properties": {
     "title": "Immobilien",
@@ -422,12 +428,22 @@
   "Footer": {
     "tagline": "Immobiliensuche in ganz Europa.",
     "properties": "Immobilien",
-    "partners": "Partner / XML",
+    "partners": "Makler-Anbindung",
     "login": "Anmelden",
     "register": "Registrieren",
     "privacy": "Datenschutz",
     "terms": "Nutzungsbedingungen",
-    "copyright": "© {year} Nunvio. Alle Rechte vorbehalten."
+    "copyright": "© {year} Nunvio. Alle Rechte vorbehalten.",
+    "colSearch": "Suchen",
+    "flatsSale": "Wohnungen kaufen",
+    "housesSale": "Häuser kaufen",
+    "rent": "Mieten",
+    "prices": "Immobilienpreise",
+    "colAgencies": "Für Makler",
+    "connect": "Inserate anbinden",
+    "addListing": "Inserat aufgeben",
+    "colCompany": "Nunvio",
+    "contact": "Kontakt"
   },
   "Partners": {
     "title": "Anbindung für Immobilienmakler",

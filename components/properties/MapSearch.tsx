@@ -107,6 +107,29 @@ function ViewController({
   programmaticAt: { current: number };
 }) {
   const map = useMap();
+
+  // List / split / map-only view and the draggable divider change the map's
+  // size: re-measure (keeping the centre) without counting it as the user
+  // moving the map, so it does not start a new area search.
+  useEffect(() => {
+    const el = map.getContainer();
+    let raf = 0;
+    const ro = new ResizeObserver(() => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        // Hidden map (phones, list-only view): nothing to measure.
+        if (el.clientWidth === 0 || el.clientHeight === 0) return;
+        programmaticAt.current = Date.now();
+        map.invalidateSize({ pan: false });
+      });
+    });
+    ro.observe(el);
+    return () => {
+      cancelAnimationFrame(raf);
+      ro.disconnect();
+    };
+  }, [map, programmaticAt]);
+
   // Searching the visible map area: the map is where the user put it.
   const key = area ? `area:${serializeArea(area)}` : location ? `loc:${location.toLowerCase()}` : place && bbox ? `place:${place}:${bbox.join(",")}` : bbox ? "bbox" : "home";
   const initialised = useRef(false);
@@ -451,7 +474,7 @@ export default function MapSearch({ fallback = [] }: { fallback?: Fallback[] }) 
   };
 
   return (
-    <div className="relative h-full min-h-[420px] w-full overflow-hidden rounded-lg">
+    <div className="@container relative h-full min-h-[420px] w-full overflow-hidden rounded-lg">
       <style jsx global>{`
         .nv-map-pill,
         .nv-map-cluster {
@@ -586,7 +609,7 @@ export default function MapSearch({ fallback = [] }: { fallback?: Fallback[] }) 
       </MapContainer>
 
       {!drawing && !area && (
-        <label className="absolute right-3 top-14 z-[500] flex cursor-pointer select-none items-center gap-2 rounded-full bg-white px-3 py-1.5 text-xs font-semibold text-gray-900 shadow-md sm:top-3">
+        <label className="absolute right-3 top-14 z-[500] flex cursor-pointer select-none items-center gap-2 rounded-full bg-white px-3 py-1.5 text-xs font-semibold text-gray-900 shadow-md @[640px]:top-3">
           <input
             type="checkbox"
             checked={syncList}

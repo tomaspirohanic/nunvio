@@ -113,7 +113,13 @@
     "typeLandCommercial": "Comercial",
     "typeLandGarden": "Quintais",
     "onlyReduced": "Só preço reduzido",
-    "listShow": "Ver lista"
+    "listShow": "Ver lista",
+    "viewLabel": "Vista",
+    "viewList": "Lista",
+    "viewSplit": "Lista + mapa",
+    "viewMap": "Mapa",
+    "viewResize": "Redimensionar lista e mapa",
+    "viewListCount": "Lista ({count})"
   },
   "Properties": {
     "title": "Imóveis",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Pesquisa de imóveis em toda a Europa.",
     "properties": "Imóveis",
-    "partners": "Parceiros / XML",
+    "partners": "Ligação imobiliárias",
     "login": "Entrar",
     "register": "Registar",
     "privacy": "Privacidade",
     "terms": "Termos",
-    "copyright": "© {year} Nunvio. Todos os direitos reservados."
+    "copyright": "© {year} Nunvio. Todos os direitos reservados.",
+    "colSearch": "Pesquisar",
+    "flatsSale": "Apartamentos à venda",
+    "housesSale": "Moradias à venda",
+    "rent": "Arrendamento",
+    "prices": "Preços de imóveis",
+    "colAgencies": "Para imobiliárias",
+    "connect": "Ligar anúncios",
+    "addListing": "Publicar anúncio",
+    "colCompany": "Nunvio",
+    "contact": "Contacto"
   },
   "Partners": {
     "title": "Ligação para imobiliárias",

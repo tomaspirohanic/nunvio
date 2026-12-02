@@ -113,7 +113,13 @@
     "typeLandCommercial": "Комерційна",
     "typeLandGarden": "Сади",
     "onlyReduced": "Лише зі зниженою ціною",
-    "listShow": "Показати список"
+    "listShow": "Показати список",
+    "viewLabel": "Вигляд",
+    "viewList": "Список",
+    "viewSplit": "Список + карта",
+    "viewMap": "Карта",
+    "viewResize": "Змінити ширину списку та карти",
+    "viewListCount": "Список ({count})"
   },
   "Properties": {
     "title": "Нерухомість",
@@ -405,7 +411,17 @@
     "privacy": "Конфіденційність",
     "terms": "Умови",
     "copyright": "© {year} Nunvio. Усі права захищено.",
-    "partners": "Партнери / XML"
+    "partners": "Підключення агентств",
+    "colSearch": "Пошук",
+    "flatsSale": "Квартири на продаж",
+    "housesSale": "Будинки на продаж",
+    "rent": "Оренда",
+    "prices": "Ціни на нерухомість",
+    "colAgencies": "Для агентств",
+    "connect": "Підключення оголошень",
+    "addListing": "Додати оголошення",
+    "colCompany": "Nunvio",
+    "contact": "Контакти"
   },
   "Privacy": {
     "title": "Політика конфіденційності",

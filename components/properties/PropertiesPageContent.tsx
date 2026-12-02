@@ -43,7 +43,7 @@ export default function PropertiesPageContent({
               onClick={() => setViewMode("list")}
               className={`px-4 py-2 rounded-md text-sm font-medium transition-colors ${
                 viewMode === "list"
-                  ? "bg-blue-600 text-white"
+                  ? "bg-red-600 text-white"
                   : "text-gray-700 hover:bg-gray-100"
               }`}
             >
@@ -68,7 +68,7 @@ export default function PropertiesPageContent({
               onClick={() => setViewMode("map")}
               className={`px-4 py-2 rounded-md text-sm font-medium transition-colors ${
                 viewMode === "map"
-                  ? "bg-blue-600 text-white"
+                  ? "bg-red-600 text-white"
                   : "text-gray-700 hover:bg-gray-100"
               }`}
             >

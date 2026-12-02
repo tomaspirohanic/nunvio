@@ -113,7 +113,13 @@
     "typeLandCommercial": "商业用地",
     "typeLandGarden": "花园",
     "onlyReduced": "仅看降价房源",
-    "listShow": "显示列表"
+    "listShow": "显示列表",
+    "viewLabel": "视图",
+    "viewList": "列表",
+    "viewSplit": "列表 + 地图",
+    "viewMap": "地图",
+    "viewResize": "调整列表和地图宽度",
+    "viewListCount": "列表（{count}）"
   },
   "Properties": {
     "title": "房产",
@@ -405,7 +411,17 @@
     "privacy": "隐私",
     "terms": "条款",
     "copyright": "© {year} Nunvio。保留所有权利。",
-    "partners": "合作伙伴 / XML"
+    "partners": "中介接入",
+    "colSearch": "搜索",
+    "flatsSale": "出售公寓",
+    "housesSale": "出售住宅",
+    "rent": "出租",
+    "prices": "房价",
+    "colAgencies": "中介专区",
+    "connect": "房源接入",
+    "addListing": "发布房源",
+    "colCompany": "Nunvio",
+    "contact": "联系我们"
   },
   "Privacy": {
     "title": "隐私政策",

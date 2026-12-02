@@ -113,7 +113,13 @@
     "typeLandCommercial": "Poslovno",
     "typeLandGarden": "Vrtovi",
     "onlyReduced": "Samo snižena cijena",
-    "listShow": "Prikaži popis"
+    "listShow": "Prikaži popis",
+    "viewLabel": "Prikaz",
+    "viewList": "Popis",
+    "viewSplit": "Popis + karta",
+    "viewMap": "Karta",
+    "viewResize": "Promijeni širinu popisa i karte",
+    "viewListCount": "Popis ({count})"
   },
   "Properties": {
     "title": "Nekretnine",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Prekogranična pretraga nekretnina diljem Europe.",
     "properties": "Nekretnine",
-    "partners": "Partneri / XML",
+    "partners": "Povezivanje agencija",
     "login": "Prijava",
     "register": "Registracija",
     "privacy": "Privatnost",
     "terms": "Uvjeti",
-    "copyright": "© {year} Nunvio. Sva prava pridržana."
+    "copyright": "© {year} Nunvio. Sva prava pridržana.",
+    "colSearch": "Pretraga",
+    "flatsSale": "Stanovi na prodaju",
+    "housesSale": "Kuće na prodaju",
+    "rent": "Najam",
+    "prices": "Cijene nekretnina",
+    "colAgencies": "Za agencije",
+    "connect": "Povezivanje oglasa",
+    "addListing": "Dodaj oglas",
+    "colCompany": "Nunvio",
+    "contact": "Kontakt"
   },
   "Partners": {
     "title": "Povezivanje za agencije za nekretnine",

@@ -21,7 +21,7 @@ export default function PropertyNotFound() {
       <p className="text-gray-600 mb-8">{t("propertyBody")}</p>
       <Link
         href="/properties"
-        className="inline-block bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700 transition-colors"
+        className="inline-block bg-red-600 text-white px-6 py-3 rounded-lg hover:bg-red-700 transition-colors"
       >
         {t("browseAll")}
       </Link>

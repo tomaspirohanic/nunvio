@@ -77,7 +77,7 @@ export default async function DashboardNav() {
           </div>
           <Link
             href="/dashboard/agency/setup"
-            className="block px-4 py-2 bg-blue-600 text-white hover:bg-blue-700 rounded transition-colors font-medium"
+            className="block px-4 py-2 bg-red-600 text-white hover:bg-red-700 rounded transition-colors font-medium"
           >
             {t("upgradeToAgencyAccount")}
           </Link>

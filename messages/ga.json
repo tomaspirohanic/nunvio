@@ -113,7 +113,13 @@
     "typeLandCommercial": "Tráchtála",
     "typeLandGarden": "Gairdíní",
     "onlyReduced": "Praghas laghdaithe amháin",
-    "listShow": "Taispeáin an liosta"
+    "listShow": "Taispeáin an liosta",
+    "viewLabel": "Amharc",
+    "viewList": "Liosta",
+    "viewSplit": "Liosta + léarscáil",
+    "viewMap": "Léarscáil",
+    "viewResize": "Athraigh leithead an liosta agus na léarscáile",
+    "viewListCount": "Liosta ({count})"
   },
   "Properties": {
     "title": "Réadmhaoin",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Réadmhaoin trasteorann a aimsiú ar fud na hEorpa.",
     "properties": "Réadmhaoin",
-    "partners": "Comhpháirtithe / XML",
+    "partners": "Ceangal gníomhaireachtaí",
     "login": "Logáil isteach",
     "register": "Cláraigh",
     "privacy": "Príobháideachas",
     "terms": "Téarmaí",
-    "copyright": "© {year} Nunvio. Gach ceart ar cosaint."
+    "copyright": "© {year} Nunvio. Gach ceart ar cosaint.",
+    "colSearch": "Cuardaigh",
+    "flatsSale": "Árasáin ar díol",
+    "housesSale": "Tithe ar díol",
+    "rent": "Ar cíos",
+    "prices": "Praghsanna réadmhaoine",
+    "colAgencies": "Do ghníomhaireachtaí",
+    "connect": "Ceangail d'fhógraí",
+    "addListing": "Cuir fógra leis",
+    "colCompany": "Nunvio",
+    "contact": "Teagmháil"
   },
   "Partners": {
     "title": "Ceangal do ghníomhaireachtaí eastáit",

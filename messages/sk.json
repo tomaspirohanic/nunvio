@@ -113,7 +113,13 @@
     "typeLandCommercial": "Komerčné",
     "typeLandGarden": "Záhrady",
     "onlyReduced": "Iba zlacnené",
-    "listShow": "Zobraziť zoznam"
+    "listShow": "Zobraziť zoznam",
+    "viewLabel": "Zobrazenie",
+    "viewList": "Zoznam",
+    "viewSplit": "Zoznam + mapa",
+    "viewMap": "Mapa",
+    "viewResize": "Zmeniť šírku zoznamu a mapy",
+    "viewListCount": "Zoznam ({count})"
   },
   "Properties": {
     "title": "Nehnuteľnosti",
@@ -401,12 +407,22 @@
   "Footer": {
     "tagline": "Cezhraničné vyhľadávanie nehnuteľností v Európe.",
     "properties": "Nehnuteľnosti",
-    "partners": "Partneri / XML",
+    "partners": "Napojenie pre kancelárie",
     "login": "Prihlásenie",
     "register": "Registrácia",
     "privacy": "Súkromie",
     "terms": "Podmienky",
-    "copyright": "© {year} Nunvio. Všetky práva vyhradené."
+    "copyright": "© {year} Nunvio. Všetky práva vyhradené.",
+    "colSearch": "Hľadať",
+    "flatsSale": "Byty na predaj",
+    "housesSale": "Domy na predaj",
+    "rent": "Prenájom",
+    "prices": "Ceny nehnuteľností",
+    "colAgencies": "Pre realitné kancelárie",
+    "connect": "Napojenie inzerátov",
+    "addListing": "Pridať inzerát",
+    "colCompany": "Nunvio",
+    "contact": "Kontakt"
   },
   "Partners": {
     "title": "Napojenie pre realitné kancelárie",

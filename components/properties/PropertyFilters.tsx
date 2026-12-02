@@ -109,7 +109,7 @@ export default function PropertyFilters({ initialFilters }: PropertyFiltersProps
             value={filters.country}
             onChange={(e) => handleFilterChange("country", e.target.value)}
             placeholder={t("countryPlaceholder")}
-            className="w-full px-3 py-2 text-gray-900 bg-white border border-gray-300 rounded-md placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            className="w-full px-3 py-2 text-gray-900 bg-white border border-gray-300 rounded-md placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-red-500"
           />
         </div>
 
@@ -122,7 +122,7 @@ export default function PropertyFilters({ initialFilters }: PropertyFiltersProps
             id="propertyType"
             value={filters.propertyType}
             onChange={(e) => handleFilterChange("propertyType", e.target.value)}
-            className="w-full px-3 py-2 text-gray-900 bg-white border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            className="w-full px-3 py-2 text-gray-900 bg-white border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-red-500"
           >
             <option value="">{t("allTypes")}</option>
             <option value={PropertyType.HOUSE}>{tPropertyTypes("HOUSE")}</option>
@@ -141,7 +141,7 @@ export default function PropertyFilters({ initialFilters }: PropertyFiltersProps
             id="currency"
             value={filters.currency}
             onChange={(e) => handleFilterChange("currency", e.target.value)}
-            className="w-full px-3 py-2 text-gray-900 bg-white border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+            className="w-full px-3 py-2 text-gray-900 bg-white border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-red-500"
           >
             <option value="">{t("allCurrencies")}</option>
             <option value={Currency.EUR}>EUR (€)</option>
@@ -164,7 +164,7 @@ export default function PropertyFilters({ initialFilters }: PropertyFiltersProps
                 onChange={(e) => handleFilterChange("minPrice", e.target.value)}
                 placeholder={t("min")}
                 min="0"
-                className="w-full px-3 py-2 text-gray-900 bg-white border border-gray-300 rounded-md placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                className="w-full px-3 py-2 text-gray-900 bg-white border border-gray-300 rounded-md placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-red-500"
               />
             </div>
             <div>
@@ -175,7 +175,7 @@ export default function PropertyFilters({ initialFilters }: PropertyFiltersProps
                 onChange={(e) => handleFilterChange("maxPrice", e.target.value)}
                 placeholder={t("max")}
                 min="0"
-                className="w-full px-3 py-2 text-gray-900 bg-white border border-gray-300 rounded-md placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
+                className="w-full px-3 py-2 text-gray-900 bg-white border border-gray-300 rounded-md placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-red-500"
               />
             </div>
           </div>
@@ -184,7 +184,7 @@ export default function PropertyFilters({ initialFilters }: PropertyFiltersProps
         {/* Apply Filters Button */}
         <button
           onClick={applyFilters}
-          className="w-full bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors"
+          className="w-full bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition-colors"
         >
           {t("applyFilters")}
         </button>

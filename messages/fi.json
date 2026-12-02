@@ -113,7 +113,13 @@
     "typeLandCommercial": "Liiketontti",
     "typeLandGarden": "Puutarhat",
     "onlyReduced": "Vain alennettu hinta",
-    "listShow": "Näytä lista"
+    "listShow": "Näytä lista",
+    "viewLabel": "Näkymä",
+    "viewList": "Lista",
+    "viewSplit": "Lista + kartta",
+    "viewMap": "Kartta",
+    "viewResize": "Muuta listan ja kartan leveyttä",
+    "viewListCount": "Lista ({count})"
   },
   "Properties": {
     "title": "Asunnot",
@@ -400,12 +406,22 @@
   "Footer": {
     "tagline": "Rajat ylittävä asuntohaku koko Euroopassa.",
     "properties": "Asunnot",
-    "partners": "Kumppanit / XML",
+    "partners": "Välittäjäliittymä",
     "login": "Kirjaudu",
     "register": "Rekisteröidy",
     "privacy": "Tietosuoja",
     "terms": "Käyttöehdot",
-    "copyright": "© {year} Nunvio. Kaikki oikeudet pidätetään."
+    "copyright": "© {year} Nunvio. Kaikki oikeudet pidätetään.",
+    "colSearch": "Haku",
+    "flatsSale": "Myytävät asunnot",
+    "housesSale": "Myytävät talot",
+    "rent": "Vuokralle",
+    "prices": "Asuntojen hinnat",
+    "colAgencies": "Välittäjille",
+    "connect": "Ilmoitusten liittäminen",
+    "addListing": "Lisää ilmoitus",
+    "colCompany": "Nunvio",
+    "contact": "Yhteystiedot"
   },
   "Partners": {
     "title": "Liittyminen kiinteistönvälittäjille",

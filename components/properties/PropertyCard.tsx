@@ -175,7 +175,7 @@ export default function PropertyCard({
       href={`/properties/${property.id}`}
       className="w-full bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow block"
     >
-      <div className="relative w-full h-56 md:h-60 bg-gray-100">
+      <div className="relative w-full aspect-[4/3] bg-gray-100">
         <img
           loading="lazy"
           decoding="async"
@@ -201,36 +201,38 @@ export default function PropertyCard({
         )}
       </div>
 
-      <div className="p-5 md:p-6">
-        <div className="flex items-start justify-between gap-3">
-          <div>
-            <div className="text-2xl font-bold text-gray-900 leading-tight">
-              {formattedPrice}
-              {property.offerType === "RENT" ? (
-                <span className="text-base font-medium text-gray-500"> {t("perMonth")}</span>
-              ) : null}
-            </div>
-            {formattedPreviousPrice && dropPercent >= 1 && (
-              <div className="text-sm text-gray-400 line-through">{formattedPreviousPrice}</div>
-            )}
-            <div className="mt-1 text-xs font-semibold uppercase tracking-wide text-gray-500">
-              {property.offerType === "RENT" ? t("forRent") : t("forSale")}
-            </div>
-            {statusLabel && (
-              <div className="mt-1 text-sm font-bold text-green-600">
-                {statusLabel}
-              </div>
-            )}
+      <div className="p-5">
+        {/* Price first, then the listing's name (the most important text),
+            then where it is and its size. */}
+        <div className="flex items-baseline justify-between gap-3">
+          <div className="text-2xl font-bold leading-tight text-gray-900">
+            {formattedPrice}
+            {property.offerType === "RENT" ? (
+              <span className="text-base font-medium text-gray-500"> {t("perMonth")}</span>
+            ) : null}
           </div>
+          <span className="shrink-0 rounded-full bg-gray-100 px-2.5 py-1 text-xs font-semibold text-gray-700">
+            {property.offerType === "RENT" ? t("forRent") : t("forSale")}
+          </span>
+        </div>
+        {formattedPreviousPrice && dropPercent >= 1 && (
+          <div className="text-sm text-gray-400 line-through">{formattedPreviousPrice}</div>
+        )}
+        {statusLabel && (
+          <div className="mt-1 text-sm font-bold text-green-600">{statusLabel}</div>
+        )}
+
+        <div className="mt-2 line-clamp-1 text-base font-semibold text-gray-900">
+          {displayTitle}
         </div>
 
-        <div className="mt-4 text-gray-600 text-sm font-medium">
+        <div className="mt-1 text-sm text-gray-600">
           {property.city}, {displayCountry}
         </div>
 
         {/* Zero means "not given" (e.g. commercial space): never show "0". */}
         {(property.bedrooms > 0 || property.bathrooms > 0 || property.areaSqm > 0) && (
-          <div className="mt-3 flex items-center gap-4 text-sm text-gray-600">
+          <div className="mt-3 flex items-center gap-4 border-t border-gray-100 pt-3 text-sm text-gray-600">
             {property.bedrooms > 0 && (
               <span className="inline-flex items-center gap-2" title={t("bedrooms")}>
                 <DoorOpen className="w-4 h-4 text-gray-500" />
@@ -254,11 +256,6 @@ export default function PropertyCard({
           </div>
         )}
 
-        <div className="mt-4 pt-4 border-t border-gray-100">
-          <div className="text-sm font-semibold text-gray-900 line-clamp-1">
-            {displayTitle}
-          </div>
-        </div>
       </div>
     </Link>
   );
