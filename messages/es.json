@@ -141,7 +141,9 @@
     "forSale": "En venta",
     "forRent": "En alquiler",
     "perMonth": "/mes",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "Vídeo",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "Precio",
@@ -182,7 +184,15 @@
     "mapUnavailableTitle": "Mapa no disponible",
     "mapUnavailableDesc": "Este anuncio no tiene coordenadas GPS guardadas.",
     "forSale": "En venta",
-    "forRent": "En alquiler"
+    "forRent": "En alquiler",
+    "mediaTitle": "Vídeo y visita virtual 3D",
+    "mediaVideo": "Vídeo",
+    "mediaTour": "Visita 3D",
+    "mediaPlayVideo": "Reproducir vídeo",
+    "mediaStartTour": "Iniciar visita 3D",
+    "mediaOpenVideo": "Abrir vídeo",
+    "mediaOpenTour": "Abrir visita 3D",
+    "mediaOpenFull": "Abrir en una ventana nueva"
   },
   "PropertyTypes": {
     "HOUSE": "Casa",
@@ -298,7 +308,11 @@
     "statusDraft": "Borrador",
     "statusArchived": "Archivado",
     "contactPhone": "Teléfono de contacto",
-    "newBuild": "Obra nueva"
+    "newBuild": "Obra nueva",
+    "videoUrl": "Enlace del vídeo",
+    "videoUrlHint": "YouTube, Vimeo o un archivo .mp4 (opcional)",
+    "virtualTourUrl": "Enlace de la visita 3D",
+    "virtualTourUrlHint": "Matterport, Kuula, etc. (opcional)"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "Nombre de la agencia",

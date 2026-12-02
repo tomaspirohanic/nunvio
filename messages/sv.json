@@ -141,7 +141,9 @@
     "propertiesFound": "{count, plural, =0 {Inga bostäder hittades} =1 {1 bostad hittades} other {# bostäder hittades}}",
     "beFirst": "Bli först att annonsera",
     "perMonth": "/månad",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "Video",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "Pris",
@@ -193,7 +195,15 @@
     "descriptionTitle": "Beskrivning",
     "locationTitle": "Läge",
     "mapUnavailableTitle": "Kartan är inte tillgänglig",
-    "mapUnavailableDesc": "Den här annonsen har inga sparade GPS-koordinater."
+    "mapUnavailableDesc": "Den här annonsen har inga sparade GPS-koordinater.",
+    "mediaTitle": "Video och 3D-visning",
+    "mediaVideo": "Video",
+    "mediaTour": "3D-visning",
+    "mediaPlayVideo": "Spela upp video",
+    "mediaStartTour": "Starta 3D-visning",
+    "mediaOpenVideo": "Öppna video",
+    "mediaOpenTour": "Öppna 3D-visning",
+    "mediaOpenFull": "Öppna i nytt fönster"
   },
   "Filters": {
     "title": "Filter",
@@ -275,7 +285,11 @@
     "statusDraft": "Utkast",
     "statusArchived": "Arkiverad",
     "contactPhone": "Kontakttelefon",
-    "newBuild": "Nyproduktion"
+    "newBuild": "Nyproduktion",
+    "videoUrl": "Länk till video",
+    "videoUrlHint": "YouTube, Vimeo eller en .mp4-fil (valfritt)",
+    "virtualTourUrl": "Länk till 3D-visning",
+    "virtualTourUrlHint": "Matterport, Kuula m.fl. (valfritt)"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "Byråns namn",

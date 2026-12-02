@@ -15,6 +15,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import PropertyPrice from "@/components/properties/PropertyPrice";
 import PropertyDetailMapClient from "@/components/properties/PropertyDetailMapClient";
 import PropertyGallery from "@/components/properties/PropertyGallery";
+import ListingMediaSection, { ListingMediaJump } from "@/components/properties/ListingMediaSection";
 import ContactBox from "@/components/properties/ContactBox";
 import AreaValue from "@/components/common/AreaValue";
 import {
@@ -73,6 +74,8 @@ const getPropertyForPublicDetail = cache(async function getPropertyForPublicDeta
         offerType: true,
         contactPhone: true,
         images: true,
+        videoUrl: true,
+        virtualTourUrl: true,
         propertyImages: {
           orderBy: { order: "asc" },
           select: { url: true, order: true },
@@ -279,6 +282,9 @@ export default async function PropertyDetailPage({
     <div className="bg-white">
       <div className="max-w-7xl mx-auto px-4 mt-6">
         <PropertyGallery images={galleryImages} />
+        {(property.videoUrl || property.virtualTourUrl) && (
+          <ListingMediaJump hasVideo={Boolean(property.videoUrl)} hasTour={Boolean(property.virtualTourUrl)} />
+        )}
 
         {/* Header */}
         <div className="mt-8">
@@ -374,6 +380,14 @@ export default async function PropertyDetailPage({
                 price={property.price}
                 currency={property.currency}
                 defaults={countryConfig(property.countryCode).mortgage}
+              />
+            )}
+
+            {(property.videoUrl || property.virtualTourUrl) && (
+              <ListingMediaSection
+                videoUrl={property.videoUrl}
+                virtualTourUrl={property.virtualTourUrl}
+                title={displayTitle}
               />
             )}
 

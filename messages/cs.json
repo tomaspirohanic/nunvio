@@ -141,7 +141,9 @@
     "forSale": "Na prodej",
     "forRent": "K pronájmu",
     "perMonth": "/měs.",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "Video",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "Cena",
@@ -182,7 +184,15 @@
     "mapUnavailableTitle": "Mapa není dostupná",
     "mapUnavailableDesc": "Tato nabídka nemá uložené GPS souřadnice.",
     "forSale": "Na prodej",
-    "forRent": "K pronájmu"
+    "forRent": "K pronájmu",
+    "mediaTitle": "Video a 3D prohlídka",
+    "mediaVideo": "Video",
+    "mediaTour": "3D prohlídka",
+    "mediaPlayVideo": "Přehrát video",
+    "mediaStartTour": "Spustit 3D prohlídku",
+    "mediaOpenVideo": "Otevřít video",
+    "mediaOpenTour": "Otevřít 3D prohlídku",
+    "mediaOpenFull": "Otevřít v novém okně"
   },
   "PropertyTypes": {
     "HOUSE": "Dům",
@@ -298,7 +308,11 @@
     "statusDraft": "Koncept",
     "statusArchived": "Archivovaný",
     "contactPhone": "Kontaktní telefon",
-    "newBuild": "Novostavba"
+    "newBuild": "Novostavba",
+    "videoUrl": "Odkaz na video",
+    "videoUrlHint": "YouTube, Vimeo nebo soubor .mp4 (nepovinné)",
+    "virtualTourUrl": "Odkaz na 3D prohlídku",
+    "virtualTourUrlHint": "Matterport, Kuula apod. (nepovinné)"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "Název kanceláře",

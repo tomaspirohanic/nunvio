@@ -141,7 +141,9 @@
     "propertiesFound": "{count, plural, =0 {Nenašli sa žiadne nehnuteľnosti} =1 {1 nehnuteľnosť nájdená} =2 {# nehnuteľnosti nájdené} =3 {# nehnuteľnosti nájdené} =4 {# nehnuteľnosti nájdené} other {# nehnuteľností nájdených}}",
     "beFirst": "Buďte prvý, kto pridá inzerát",
     "perMonth": "/mes.",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "Video",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "Cena",
@@ -193,7 +195,15 @@
     "descriptionTitle": "Popis nehnuteľnosti",
     "locationTitle": "Lokalita",
     "mapUnavailableTitle": "Mapa nie je dostupná",
-    "mapUnavailableDesc": "Táto ponuka nemá uložené GPS súradnice."
+    "mapUnavailableDesc": "Táto ponuka nemá uložené GPS súradnice.",
+    "mediaTitle": "Video a 3D prehliadka",
+    "mediaVideo": "Video",
+    "mediaTour": "3D prehliadka",
+    "mediaPlayVideo": "Prehrať video",
+    "mediaStartTour": "Spustiť 3D prehliadku",
+    "mediaOpenVideo": "Otvoriť video",
+    "mediaOpenTour": "Otvoriť 3D prehliadku",
+    "mediaOpenFull": "Otvoriť v novom okne"
   },
   "Filters": {
     "title": "Filtre",
@@ -275,7 +285,11 @@
     "statusDraft": "Koncept",
     "statusArchived": "Archivovaný",
     "contactPhone": "Kontaktný telefón",
-    "newBuild": "Novostavba"
+    "newBuild": "Novostavba",
+    "videoUrl": "Odkaz na video",
+    "videoUrlHint": "YouTube, Vimeo alebo súbor .mp4 (nepovinné)",
+    "virtualTourUrl": "Odkaz na 3D prehliadku",
+    "virtualTourUrlHint": "Matterport, Kuula a pod. (nepovinné)"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "Názov agentúry",

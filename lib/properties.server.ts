@@ -9,6 +9,7 @@
 
 "use server";
 
+import { cleanMediaUrl } from "@/lib/listing-media";
 import { priceChangeData } from "@/lib/price-history.server";
 import { countryCodeFor } from "@/lib/country-display";
 import { getServerSession } from "next-auth/next";
@@ -108,6 +109,8 @@ export async function createProperty(input: CreatePropertyInput) {
         offerType: input.offerType ?? ListingOffer.SALE,
         contactPhone: input.contactPhone?.trim() || null,
         isNewBuild: input.isNewBuild ?? false,
+        videoUrl: cleanMediaUrl(input.videoUrl),
+        virtualTourUrl: cleanMediaUrl(input.virtualTourUrl),
         status: (input.status as PropertyStatus) || PropertyStatus.PUBLISHED,
         images: imageUrls, // legacy array (keep in sync for now)
         ...(imageUrls.length > 0
@@ -204,6 +207,8 @@ export async function updateProperty(
         offerType: input.offerType ?? ListingOffer.SALE,
         contactPhone: input.contactPhone?.trim() || null,
         isNewBuild: input.isNewBuild ?? false,
+        ...(input.videoUrl !== undefined && { videoUrl: cleanMediaUrl(input.videoUrl) }),
+        ...(input.virtualTourUrl !== undefined && { virtualTourUrl: cleanMediaUrl(input.virtualTourUrl) }),
         ...priceChangeData(existing, input.price, input.currency),
         ...(input.status
           ? { status: input.status as PropertyStatus }

@@ -141,7 +141,9 @@
     "propertiesFound": "{count, plural, =0 {Aucun bien trouvé} =1 {1 bien trouvé} other {# biens trouvés}}",
     "beFirst": "Soyez le premier à publier",
     "perMonth": "/mois",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "Vidéo",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "Prix",
@@ -193,7 +195,15 @@
     "descriptionTitle": "Description",
     "locationTitle": "Emplacement",
     "mapUnavailableTitle": "Carte indisponible",
-    "mapUnavailableDesc": "Cette annonce n'a pas de coordonnées GPS enregistrées."
+    "mapUnavailableDesc": "Cette annonce n'a pas de coordonnées GPS enregistrées.",
+    "mediaTitle": "Vidéo et visite virtuelle 3D",
+    "mediaVideo": "Vidéo",
+    "mediaTour": "Visite 3D",
+    "mediaPlayVideo": "Lire la vidéo",
+    "mediaStartTour": "Lancer la visite 3D",
+    "mediaOpenVideo": "Ouvrir la vidéo",
+    "mediaOpenTour": "Ouvrir la visite 3D",
+    "mediaOpenFull": "Ouvrir dans une nouvelle fenêtre"
   },
   "Filters": {
     "title": "Filtres",
@@ -275,7 +285,11 @@
     "statusDraft": "Brouillon",
     "statusArchived": "Archivée",
     "contactPhone": "Téléphone de contact",
-    "newBuild": "Neuf"
+    "newBuild": "Neuf",
+    "videoUrl": "Lien de la vidéo",
+    "videoUrlHint": "YouTube, Vimeo ou un fichier .mp4 (facultatif)",
+    "virtualTourUrl": "Lien de la visite 3D",
+    "virtualTourUrlHint": "Matterport, Kuula, etc. (facultatif)"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "Nom de l'agence",

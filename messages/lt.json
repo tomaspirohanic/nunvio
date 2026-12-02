@@ -141,7 +141,9 @@
     "propertiesFound": "{count, plural, =0 {Objektų nerasta} =1 {Rastas 1 objektas} one {Rastas # objektas} few {Rasti # objektai} many {Rasta # objekto} other {Rasta # objektų}}",
     "beFirst": "Būkite pirmas",
     "perMonth": "/mėn.",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "Vaizdo įrašas",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "Kaina",
@@ -193,7 +195,15 @@
     "descriptionTitle": "Aprašymas",
     "locationTitle": "Vieta",
     "mapUnavailableTitle": "Žemėlapis nepasiekiamas",
-    "mapUnavailableDesc": "Šis skelbimas neturi išsaugotų GPS koordinačių."
+    "mapUnavailableDesc": "Šis skelbimas neturi išsaugotų GPS koordinačių.",
+    "mediaTitle": "Vaizdo įrašas ir 3D turas",
+    "mediaVideo": "Vaizdo įrašas",
+    "mediaTour": "3D turas",
+    "mediaPlayVideo": "Paleisti vaizdo įrašą",
+    "mediaStartTour": "Pradėti 3D turą",
+    "mediaOpenVideo": "Atidaryti vaizdo įrašą",
+    "mediaOpenTour": "Atidaryti 3D turą",
+    "mediaOpenFull": "Atidaryti naujame lange"
   },
   "Filters": {
     "title": "Filtrai",
@@ -275,7 +285,11 @@
     "statusDraft": "Juodraštis",
     "statusArchived": "Archyvuotas",
     "contactPhone": "Kontaktinis telefonas",
-    "newBuild": "Nauja statyba"
+    "newBuild": "Nauja statyba",
+    "videoUrl": "Vaizdo įrašo nuoroda",
+    "videoUrlHint": "YouTube, Vimeo arba .mp4 failas (neprivaloma)",
+    "virtualTourUrl": "3D turo nuoroda",
+    "virtualTourUrlHint": "Matterport, Kuula ir kt. (neprivaloma)"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "Agentūros pavadinimas",

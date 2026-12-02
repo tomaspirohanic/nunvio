@@ -28,6 +28,10 @@ export interface CreatePropertyInput {
   status?: "DRAFT" | "PUBLISHED" | "ARCHIVED";
   address?: string;
   images?: string[];
+  /** Video link (YouTube, Vimeo, .mp4…); "" clears it, undefined keeps it */
+  videoUrl?: string;
+  /** 3D virtual tour link (Matterport, Kuula…); "" clears it, undefined keeps it */
+  virtualTourUrl?: string;
 }
 
 export interface PublicPropertyFilters {

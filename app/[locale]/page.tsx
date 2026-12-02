@@ -33,6 +33,8 @@ const getHomeData = unstable_cache(
         propertyType: true,
         offerType: true,
         images: true,
+        videoUrl: true,
+        virtualTourUrl: true,
         promotionLevel: true,
         featuredUntil: true,
         bedrooms: true,
@@ -60,6 +62,8 @@ const getHomeData = unstable_cache(
             propertyType: true,
             offerType: true,
             images: true,
+            videoUrl: true,
+            virtualTourUrl: true,
             promotionLevel: true,
             featuredUntil: true,
             bedrooms: true,
@@ -80,7 +84,7 @@ const getHomeData = unstable_cache(
     }));
     return { propertyCount, promoted, isLatest };
   },
-  ["home-data-v2"],
+  ["home-data-v3"],
   { revalidate: 300, tags: [LISTINGS_CACHE_TAG] }
 );
 

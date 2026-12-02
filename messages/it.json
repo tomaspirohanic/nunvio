@@ -141,7 +141,9 @@
     "propertiesFound": "{count, plural, =0 {Nessun immobile trovato} =1 {1 immobile trovato} other {# immobili trovati}}",
     "beFirst": "Pubblica per primo",
     "perMonth": "/mese",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "Video",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "Prezzo",
@@ -193,7 +195,15 @@
     "descriptionTitle": "Descrizione",
     "locationTitle": "Posizione",
     "mapUnavailableTitle": "Mappa non disponibile",
-    "mapUnavailableDesc": "Questo annuncio non ha coordinate GPS salvate."
+    "mapUnavailableDesc": "Questo annuncio non ha coordinate GPS salvate.",
+    "mediaTitle": "Video e tour virtuale 3D",
+    "mediaVideo": "Video",
+    "mediaTour": "Tour 3D",
+    "mediaPlayVideo": "Riproduci video",
+    "mediaStartTour": "Avvia il tour 3D",
+    "mediaOpenVideo": "Apri video",
+    "mediaOpenTour": "Apri il tour 3D",
+    "mediaOpenFull": "Apri in una nuova finestra"
   },
   "Filters": {
     "title": "Filtri",
@@ -275,7 +285,11 @@
     "statusDraft": "Bozza",
     "statusArchived": "Archiviato",
     "contactPhone": "Telefono di contatto",
-    "newBuild": "Nuova costruzione"
+    "newBuild": "Nuova costruzione",
+    "videoUrl": "Link al video",
+    "videoUrlHint": "YouTube, Vimeo o un file .mp4 (facoltativo)",
+    "virtualTourUrl": "Link al tour 3D",
+    "virtualTourUrlHint": "Matterport, Kuula, ecc. (facoltativo)"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "Nome dell'agenzia",

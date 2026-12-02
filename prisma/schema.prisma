@@ -188,6 +188,10 @@ model Property {
   /// Full selected address (street + city…), for display; `city` stays searchable
   address      String?
   images       String[]     @default([])
+  /// Video link (YouTube, Vimeo, .mp4…) from the agency feed or form
+  videoUrl       String?
+  /// 3D virtual walk-through link (Matterport, Kuula…)
+  virtualTourUrl String?
 
   externalId       String?
   /// Hash of the imported feed payload (content). Unchanged hash = skip the DB write.

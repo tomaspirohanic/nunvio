@@ -141,7 +141,9 @@
     "propertiesFound": "{count, plural, =0 {物件が見つかりません} other {# 件の物件が見つかりました}}",
     "beFirst": "最初の掲載者になろう",
     "perMonth": "/月",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "動画",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "価格",
@@ -193,7 +195,15 @@
     "descriptionTitle": "説明",
     "locationTitle": "所在地",
     "mapUnavailableTitle": "地図を表示できません",
-    "mapUnavailableDesc": "この物件には GPS 座標が保存されていません。"
+    "mapUnavailableDesc": "この物件には GPS 座標が保存されていません。",
+    "mediaTitle": "動画と3Dツアー",
+    "mediaVideo": "動画",
+    "mediaTour": "3Dツアー",
+    "mediaPlayVideo": "動画を再生",
+    "mediaStartTour": "3Dツアーを開始",
+    "mediaOpenVideo": "動画を開く",
+    "mediaOpenTour": "3Dツアーを開く",
+    "mediaOpenFull": "新しいウィンドウで開く"
   },
   "Filters": {
     "title": "絞り込み条件",
@@ -275,7 +285,11 @@
     "statusDraft": "下書き",
     "statusArchived": "アーカイブ済み",
     "contactPhone": "連絡先電話番号",
-    "newBuild": "新築"
+    "newBuild": "新築",
+    "videoUrl": "動画のリンク",
+    "videoUrlHint": "YouTube、Vimeo、または .mp4 ファイル（任意）",
+    "virtualTourUrl": "3Dツアーのリンク",
+    "virtualTourUrlHint": "Matterport、Kuula など（任意）"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "会社名",

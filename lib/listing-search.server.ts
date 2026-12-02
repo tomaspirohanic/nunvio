@@ -185,6 +185,8 @@ const cachedSearch = unstable_cache(
         propertyType: true,
         offerType: true,
         images: true,
+        videoUrl: true,
+        virtualTourUrl: true,
         promotionLevel: true,
         featuredUntil: true,
         createdAt: true,
