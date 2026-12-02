@@ -56,6 +56,8 @@ export default async function NewPropertyPage({
         offerType: (formData.get("offerType") as ListingOffer) || ListingOffer.SALE,
         contactPhone: (formData.get("contactPhone") as string) || undefined,
         isNewBuild: formData.get("isNewBuild") === "true",
+        videoUrl: ((formData.get("videoUrl") as string) ?? "").trim(),
+        virtualTourUrl: ((formData.get("virtualTourUrl") as string) ?? "").trim(),
         status: (formData.get("status") as "DRAFT" | "PUBLISHED" | "ARCHIVED") || "PUBLISHED",
         images: images, // Pass array (empty or with URLs)
       });

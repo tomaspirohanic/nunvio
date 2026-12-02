@@ -13,6 +13,7 @@
 // - "nunvio":   our own format + generic SK/CZ aliases (lib/import-xml.ts).
 // ============================================
 
+import { extractListingMedia, pickListingMedia } from "@/lib/listing-media";
 import {
   Currency,
   ListingOffer,
@@ -305,6 +306,7 @@ export function normalizeSrealityProperty(
       srealityCode(prop, "building_condition") === 6 ||
       /novostavb/i.test(newBuildRaw) ||
       textValue(prop.novostavba) === "1",
+    ...extractListingMedia(prop),
   };
 }
 
@@ -446,6 +448,24 @@ export function normalizeOpenImmoProperty(
         .filter(Boolean)
         .join(", ") || null,
     isNewBuild: alter.toUpperCase() === "NEUBAU",
+    ...openImmoMedia(prop, anhaenge),
+  };
+}
+
+/** Video / 3D tour: <anhang gruppe="FILM|FILMLINK|LINKS">, then any known provider link. */
+function openImmoMedia(prop: Raw, anhaenge: Raw[]) {
+  const fromAttachments = pickListingMedia(
+    anhaenge
+      .filter((a) => /^(FILM|FILMLINK|LINKS)$/i.test(attr(a, "gruppe")))
+      .map((a) => ({
+        url: firstText(child(a, "daten") ?? {}, ["pfad"]),
+        hint: `${attr(a, "gruppe")} ${firstText(a, ["anhangtitel"])}`,
+      }))
+  );
+  const anywhere = extractListingMedia(prop);
+  return {
+    videoUrl: fromAttachments.videoUrl ?? anywhere.videoUrl,
+    virtualTourUrl: fromAttachments.virtualTourUrl ?? anywhere.virtualTourUrl,
   };
 }
 
@@ -538,5 +558,6 @@ export function normalizeKyeroProperty(
     imageUrls: Array.from(new Set(imageUrls)).slice(0, MAX_IMAGES_PER_PROPERTY),
     address: [textValue(prop.location_detail), city, province].filter(Boolean).join(", ") || null,
     isNewBuild: textValue(prop.new_build) === "1",
+    ...extractListingMedia(prop),
   };
 }

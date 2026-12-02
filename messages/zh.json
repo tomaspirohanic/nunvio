@@ -141,7 +141,9 @@
     "propertiesFound": "{count, plural, =0 {未找到房产} other {找到 # 套房产}}",
     "beFirst": "成为第一个",
     "perMonth": "/月",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "视频",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "价格",
@@ -193,7 +195,15 @@
     "descriptionTitle": "描述",
     "locationTitle": "位置",
     "mapUnavailableTitle": "地图不可用",
-    "mapUnavailableDesc": "此房源未保存 GPS 坐标。"
+    "mapUnavailableDesc": "此房源未保存 GPS 坐标。",
+    "mediaTitle": "视频和3D看房",
+    "mediaVideo": "视频",
+    "mediaTour": "3D看房",
+    "mediaPlayVideo": "播放视频",
+    "mediaStartTour": "开始3D看房",
+    "mediaOpenVideo": "打开视频",
+    "mediaOpenTour": "打开3D看房",
+    "mediaOpenFull": "在新窗口中打开"
   },
   "Filters": {
     "title": "筛选条件",
@@ -275,7 +285,11 @@
     "statusDraft": "草稿",
     "statusArchived": "已归档",
     "contactPhone": "联系电话",
-    "newBuild": "新建房"
+    "newBuild": "新建房",
+    "videoUrl": "视频链接",
+    "videoUrlHint": "YouTube、Vimeo 或 .mp4 文件（可选）",
+    "virtualTourUrl": "3D看房链接",
+    "virtualTourUrlHint": "Matterport、Kuula 等（可选）"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "中介名称",

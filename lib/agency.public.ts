@@ -51,6 +51,8 @@ export async function getPublicAgencyProperties(agencyId: string) {
       bathrooms: true,
       areaSqm: true,
       images: true,
+      videoUrl: true,
+      virtualTourUrl: true,
       propertyImages: {
         orderBy: { order: "asc" },
         select: { url: true, order: true },

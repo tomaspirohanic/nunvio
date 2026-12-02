@@ -67,6 +67,8 @@ function contentHash(p: NormalizedProperty): string {
   const extras: unknown[] = [];
   if (p.address) extras.push(["address", p.address]);
   if (p.isNewBuild) extras.push(["newBuild", true]);
+  if (p.videoUrl) extras.push(["video", p.videoUrl]);
+  if (p.virtualTourUrl) extras.push(["tour", p.virtualTourUrl]);
   return sha1(
     JSON.stringify([
       ...extras,
@@ -249,6 +251,8 @@ export async function importNormalizedProperties(opts: {
         lastSeenInFeedAt: seenAt,
         address: prop.address ?? null,
         isNewBuild: prop.isNewBuild ?? false,
+        videoUrl: prop.videoUrl ?? null,
+        virtualTourUrl: prop.virtualTourUrl ?? null,
       };
 
       let propertyId: string;

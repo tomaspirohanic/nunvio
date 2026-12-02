@@ -6,6 +6,7 @@
 // ============================================
 
 import { XMLParser } from "fast-xml-parser";
+import { extractListingMedia } from "@/lib/listing-media";
 import {
   detectFeedFormat,
   normalizeKyeroProperty,
@@ -53,6 +54,10 @@ export type NormalizedProperty = {
   address?: string | null;
   /** New development (novostavba / Neubau / new_build). */
   isNewBuild?: boolean;
+  /** Video link (YouTube, Vimeo, .mp4…) when the feed has one. */
+  videoUrl?: string | null;
+  /** 3D virtual tour link (Matterport, Kuula…) when the feed has one. */
+  virtualTourUrl?: string | null;
 };
 
 /** Which export dialect a listing came in (shown to partners when validating). */
@@ -669,6 +674,7 @@ function normalizeNunvioProperty(
     isNewBuild: parseBool(
       firstText(prop, ["isNewBuild", "newBuild", "new_build", "novostavba", "novostavby"])
     ),
+    ...extractListingMedia(prop),
   };
 }
 

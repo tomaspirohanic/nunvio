@@ -141,7 +141,9 @@
     "propertiesFound": "{count, plural, =0 {Ni najdenih nepremičnin} =1 {Najdena 1 nepremičnina} one {Najdena # nepremičnina} two {Najdeni # nepremičnini} few {Najdene # nepremičnine} other {Najdenih # nepremičnin}}",
     "beFirst": "Bodite prvi",
     "perMonth": "/mesec",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "Video",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "Cena",
@@ -193,7 +195,15 @@
     "descriptionTitle": "Opis",
     "locationTitle": "Lokacija",
     "mapUnavailableTitle": "Zemljevid ni na voljo",
-    "mapUnavailableDesc": "Ta oglas nima shranjenih koordinat GPS."
+    "mapUnavailableDesc": "Ta oglas nima shranjenih koordinat GPS.",
+    "mediaTitle": "Video in 3D ogled",
+    "mediaVideo": "Video",
+    "mediaTour": "3D ogled",
+    "mediaPlayVideo": "Predvajaj video",
+    "mediaStartTour": "Začni 3D ogled",
+    "mediaOpenVideo": "Odpri video",
+    "mediaOpenTour": "Odpri 3D ogled",
+    "mediaOpenFull": "Odpri v novem oknu"
   },
   "Filters": {
     "title": "Filtri",
@@ -275,7 +285,11 @@
     "statusDraft": "Osnutek",
     "statusArchived": "Arhivirano",
     "contactPhone": "Kontaktni telefon",
-    "newBuild": "Novogradnja"
+    "newBuild": "Novogradnja",
+    "videoUrl": "Povezava do videa",
+    "videoUrlHint": "YouTube, Vimeo ali datoteka .mp4 (neobvezno)",
+    "virtualTourUrl": "Povezava do 3D ogleda",
+    "virtualTourUrlHint": "Matterport, Kuula ipd. (neobvezno)"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "Ime agencije",

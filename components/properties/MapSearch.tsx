@@ -37,8 +37,13 @@ type Fallback = { latitude: number | null; longitude: number | null };
 
 const DEFAULT_CENTER: [number, number] = [48.669, 19.699];
 
-function compactPrice(v: number, currency: string, locale: string) {
+/** "245 tis. €" for sales; rents stay exact ("1 040 € /mes.") so they never read as a sale price. */
+function compactPrice(v: number, currency: string, locale: string, rentSuffix?: string) {
   try {
+    if (rentSuffix && v < 100000) {
+      const exact = new Intl.NumberFormat(locale, { style: "currency", currency, maximumFractionDigits: 0 }).format(v);
+      return `${exact} ${rentSuffix}`;
+    }
     return new Intl.NumberFormat(locale, {
       style: "currency",
       currency,
@@ -252,12 +257,17 @@ type PinGroup = { key: string; lat: number; lng: number; points: Point[] };
  * bubble with a count; zooming in splits them again.
  */
 function groupPins(points: Point[], zoom: number): PinGroup[] {
-  const groups: Array<{ x: number; y: number; points: Point[] }> = [];
+  // Rent pills show the exact price + "/month", so they are wider.
+  const halfWidth = (p: Point) => (p.offerType === "RENT" ? 52 : 39);
+  const groups: Array<{ x: number; y: number; hw: number; points: Point[] }> = [];
   for (const p of points) {
     const pt = L.CRS.EPSG3857.latLngToPoint(L.latLng(p.lat, p.lng), zoom);
-    const g = groups.find((g) => Math.abs(g.x - pt.x) < 78 && Math.abs(g.y - pt.y) < 30);
-    if (g) g.points.push(p);
-    else groups.push({ x: pt.x, y: pt.y, points: [p] });
+    const hw = halfWidth(p);
+    const g = groups.find((g) => Math.abs(g.x - pt.x) < g.hw + hw && Math.abs(g.y - pt.y) < 30);
+    if (g) {
+      g.points.push(p);
+      g.hw = Math.max(g.hw, hw);
+    } else groups.push({ x: pt.x, y: pt.y, hw, points: [p] });
   }
   return groups.map((g) => ({
     key: g.points.map((p) => p.id).join(","),
@@ -359,6 +369,7 @@ function PinTracker({
 
 export default function MapSearch({ fallback = [] }: { fallback?: Fallback[] }) {
   const t = useTranslations("MapSearch");
+  const tProps = useTranslations("Properties");
   const locale = useLocale();
   const router = useRouter();
   const pathname = usePathname();
@@ -597,7 +608,10 @@ export default function MapSearch({ fallback = [] }: { fallback?: Fallback[] }) 
               <Marker
                 key={p.id}
                 position={[p.lat, p.lng]}
-                icon={pillIcon(compactPrice(p.price, p.currency, locale), state)}
+                icon={pillIcon(
+                  compactPrice(p.price, p.currency, locale, p.offerType === "RENT" ? tProps("perMonth") : undefined),
+                  state
+                )}
                 zIndexOffset={state === "active" ? 1000 : 0}
                 eventHandlers={{
                   click: () => selectPin(p),

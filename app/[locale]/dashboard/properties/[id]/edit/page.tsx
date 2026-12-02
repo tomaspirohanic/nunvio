@@ -49,6 +49,8 @@ export default async function EditPropertyPage({
     offerType: property.offerType as ListingOffer,
     contactPhone: (property as any).contactPhone ?? null,
     isNewBuild: (property as any).isNewBuild ?? false,
+    videoUrl: (property as any).videoUrl ?? null,
+    virtualTourUrl: (property as any).virtualTourUrl ?? null,
     status: (property as any).status ?? "PUBLISHED",
   };
 
@@ -85,6 +87,8 @@ export default async function EditPropertyPage({
       offerType: (formData.get("offerType") as ListingOffer) || ListingOffer.SALE,
       contactPhone: (formData.get("contactPhone") as string) || undefined,
       isNewBuild: formData.get("isNewBuild") === "true",
+      videoUrl: ((formData.get("videoUrl") as string) ?? "").trim(),
+      virtualTourUrl: ((formData.get("virtualTourUrl") as string) ?? "").trim(),
       status: (formData.get("status") as "DRAFT" | "PUBLISHED" | "ARCHIVED") || "PUBLISHED",
       images,
     });

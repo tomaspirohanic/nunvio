@@ -141,7 +141,9 @@
     "propertiesFound": "{count, plural, =0 {Níor aimsíodh réadmhaoin ar bith} =1 {Aimsíodh 1 réadmhaoin} other {Aimsíodh # réadmhaoin}}",
     "beFirst": "Bí ar an gcéad duine",
     "perMonth": "/mí",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "Físeán",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "Praghas",
@@ -193,7 +195,15 @@
     "descriptionTitle": "Cur síos",
     "locationTitle": "Suíomh",
     "mapUnavailableTitle": "Níl an léarscáil ar fáil",
-    "mapUnavailableDesc": "Níl comhordanáidí GPS sábháilte don fhógra seo."
+    "mapUnavailableDesc": "Níl comhordanáidí GPS sábháilte don fhógra seo.",
+    "mediaTitle": "Físeán agus turas 3D",
+    "mediaVideo": "Físeán",
+    "mediaTour": "Turas 3D",
+    "mediaPlayVideo": "Seinn an físeán",
+    "mediaStartTour": "Tosaigh an turas 3D",
+    "mediaOpenVideo": "Oscail an físeán",
+    "mediaOpenTour": "Oscail an turas 3D",
+    "mediaOpenFull": "Oscail i bhfuinneog nua"
   },
   "Filters": {
     "title": "Scagairí",
@@ -275,7 +285,11 @@
     "statusDraft": "Dréacht",
     "statusArchived": "Cartlannaithe",
     "contactPhone": "Fón teagmhála",
-    "newBuild": "Tógáil nua"
+    "newBuild": "Tógáil nua",
+    "videoUrl": "Nasc físeáin",
+    "videoUrlHint": "YouTube, Vimeo nó comhad .mp4 (roghnach)",
+    "virtualTourUrl": "Nasc an turais 3D",
+    "virtualTourUrlHint": "Matterport, Kuula, srl. (roghnach)"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "Ainm na gníomhaireachta",

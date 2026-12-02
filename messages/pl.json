@@ -141,7 +141,9 @@
     "propertiesFound": "{count, plural, =0 {Nie znaleziono nieruchomości} =1 {Znaleziono 1 nieruchomość} one {Znaleziono # nieruchomość} few {Znaleziono # nieruchomości} many {Znaleziono # nieruchomości} other {Znaleziono # nieruchomości}}",
     "beFirst": "Dodaj ogłoszenie jako pierwszy",
     "perMonth": "/mies.",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "Wideo",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "Cena",
@@ -193,7 +195,15 @@
     "descriptionTitle": "Opis",
     "locationTitle": "Lokalizacja",
     "mapUnavailableTitle": "Mapa niedostępna",
-    "mapUnavailableDesc": "To ogłoszenie nie ma zapisanych współrzędnych GPS."
+    "mapUnavailableDesc": "To ogłoszenie nie ma zapisanych współrzędnych GPS.",
+    "mediaTitle": "Wideo i wirtualny spacer 3D",
+    "mediaVideo": "Wideo",
+    "mediaTour": "Spacer 3D",
+    "mediaPlayVideo": "Odtwórz wideo",
+    "mediaStartTour": "Rozpocznij spacer 3D",
+    "mediaOpenVideo": "Otwórz wideo",
+    "mediaOpenTour": "Otwórz spacer 3D",
+    "mediaOpenFull": "Otwórz w nowym oknie"
   },
   "Filters": {
     "title": "Filtry",
@@ -275,7 +285,11 @@
     "statusDraft": "Wersja robocza",
     "statusArchived": "Zarchiwizowane",
     "contactPhone": "Telefon kontaktowy",
-    "newBuild": "Rynek pierwotny"
+    "newBuild": "Rynek pierwotny",
+    "videoUrl": "Link do wideo",
+    "videoUrlHint": "YouTube, Vimeo lub plik .mp4 (opcjonalnie)",
+    "virtualTourUrl": "Link do spaceru 3D",
+    "virtualTourUrlHint": "Matterport, Kuula itp. (opcjonalnie)"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "Nazwa biura",

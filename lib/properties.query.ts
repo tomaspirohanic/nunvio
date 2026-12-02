@@ -84,6 +84,8 @@ export async function getUserProperties() {
       status: true,
       contactPhone: true,
       isNewBuild: true,
+      videoUrl: true,
+      virtualTourUrl: true,
       promotionLevel: true,
       featuredUntil: true,
       createdAt: true,
@@ -146,6 +148,8 @@ export async function getUserPropertyById(propertyId: string) {
       status: true,
       contactPhone: true,
       isNewBuild: true,
+      videoUrl: true,
+      virtualTourUrl: true,
       propertyImages: {
         select: {
           id: true,

@@ -141,7 +141,9 @@
     "propertiesFound": "{count, plural, =0 {Об'єктів не знайдено} =1 {Знайдено 1 об'єкт} one {Знайдено # об'єкт} few {Знайдено # об'єкти} many {Знайдено # об'єктів} other {Знайдено # об'єкта}}",
     "beFirst": "Станьте першим",
     "perMonth": "/місяць",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "Відео",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "Ціна",
@@ -193,7 +195,15 @@
     "descriptionTitle": "Опис",
     "locationTitle": "Розташування",
     "mapUnavailableTitle": "Карта недоступна",
-    "mapUnavailableDesc": "Для цього оголошення не збережено GPS-координат."
+    "mapUnavailableDesc": "Для цього оголошення не збережено GPS-координат.",
+    "mediaTitle": "Відео та 3D-тур",
+    "mediaVideo": "Відео",
+    "mediaTour": "3D-тур",
+    "mediaPlayVideo": "Дивитися відео",
+    "mediaStartTour": "Почати 3D-тур",
+    "mediaOpenVideo": "Відкрити відео",
+    "mediaOpenTour": "Відкрити 3D-тур",
+    "mediaOpenFull": "Відкрити в новому вікні"
   },
   "Filters": {
     "title": "Фільтри",
@@ -275,7 +285,11 @@
     "statusDraft": "Чернетка",
     "statusArchived": "В архіві",
     "contactPhone": "Контактний телефон",
-    "newBuild": "Новобудова"
+    "newBuild": "Новобудова",
+    "videoUrl": "Посилання на відео",
+    "videoUrlHint": "YouTube, Vimeo або файл .mp4 (необов’язково)",
+    "virtualTourUrl": "Посилання на 3D-тур",
+    "virtualTourUrlHint": "Matterport, Kuula тощо (необов’язково)"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "Назва агентства",

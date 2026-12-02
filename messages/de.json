@@ -140,7 +140,9 @@
     "resultsCount": "{count, plural, =0 {0 Ergebnisse} =1 {1 Ergebnis} other {# Ergebnisse}}",
     "resultsCountCapped": "Mehr als {count, number} Ergebnisse",
     "perMonth": "/Monat",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "Video",
+    "badgeTour": "3D"
   },
   "Filters": {
     "title": "Filter",
@@ -222,7 +224,11 @@
     "statusDraft": "Entwurf",
     "statusArchived": "Archiviert",
     "contactPhone": "Kontakttelefon",
-    "newBuild": "Neubau"
+    "newBuild": "Neubau",
+    "videoUrl": "Video-Link",
+    "videoUrlHint": "YouTube, Vimeo oder eine .mp4-Datei (optional)",
+    "virtualTourUrl": "Link zum 3D-Rundgang",
+    "virtualTourUrlHint": "Matterport, Kuula usw. (optional)"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "Agenturname",
@@ -367,7 +373,15 @@
     "descriptionTitle": "Beschreibung",
     "locationTitle": "Lage",
     "mapUnavailableTitle": "Karte nicht verfügbar",
-    "mapUnavailableDesc": "Für dieses Inserat sind keine GPS-Koordinaten gespeichert."
+    "mapUnavailableDesc": "Für dieses Inserat sind keine GPS-Koordinaten gespeichert.",
+    "mediaTitle": "Video und 3D-Rundgang",
+    "mediaVideo": "Video",
+    "mediaTour": "3D-Rundgang",
+    "mediaPlayVideo": "Video abspielen",
+    "mediaStartTour": "3D-Rundgang starten",
+    "mediaOpenVideo": "Video öffnen",
+    "mediaOpenTour": "3D-Rundgang öffnen",
+    "mediaOpenFull": "In neuem Fenster öffnen"
   },
   "Auth": {
     "loginTitle": "Anmelden",

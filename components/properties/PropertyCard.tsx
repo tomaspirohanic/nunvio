@@ -9,7 +9,7 @@ import {
 } from "@/lib/currency";
 import { formatArea, formatCurrency } from "@/lib/formatters";
 import { localizeCountryName } from "@/lib/country-display";
-import { Bath, DoorOpen, Square } from "lucide-react";
+import { Bath, DoorOpen, Play, Rotate3d, Square } from "lucide-react";
 import { PromotionLevel } from "@prisma/client";
 import type { Currency, ListingOffer, PropertyType } from "@prisma/client";
 import { useEffect, useState } from "react";
@@ -29,6 +29,9 @@ export type FeaturedProperty = {
   bathrooms: number;
   areaSqm: number;
   images?: string[];
+  /** Listing has a video / a 3D tour (shows a small badge on the photo) */
+  videoUrl?: string | null;
+  virtualTourUrl?: string | null;
   promotionLevel: PromotionLevel;
   featuredUntil: Date | string | null;
   /** Price before the latest drop (null when the price never went down) */
@@ -183,6 +186,23 @@ export default function PropertyCard({
           alt={property.title}
           className="w-full h-full object-cover"
         />
+
+        {(property.videoUrl || property.virtualTourUrl) && (
+          <div className="absolute bottom-3 left-3 z-10 flex gap-1.5">
+            {property.videoUrl && (
+              <span className="inline-flex items-center gap-1 rounded-full bg-gray-950/75 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur-sm">
+                <Play className="h-3 w-3 fill-current" aria-hidden />
+                {t("badgeVideo")}
+              </span>
+            )}
+            {property.virtualTourUrl && (
+              <span className="inline-flex items-center gap-1 rounded-full bg-gray-950/75 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur-sm">
+                <Rotate3d className="h-3.5 w-3.5" aria-hidden />
+                {t("badgeTour")}
+              </span>
+            )}
+          </div>
+        )}
 
         {promotionBadge && (
           <div className="absolute top-3 left-3 z-10">

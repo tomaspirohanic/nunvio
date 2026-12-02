@@ -50,6 +50,8 @@ interface PropertyFormProps {
     offerType?: ListingOffer;
     contactPhone?: string | null;
     isNewBuild?: boolean;
+    videoUrl?: string | null;
+    virtualTourUrl?: string | null;
     status?: "DRAFT" | "PUBLISHED" | "ARCHIVED";
     address?: string | null;
   };
@@ -302,10 +304,44 @@ export default function PropertyForm({
           name="isNewBuild"
           value="true"
           defaultChecked={initialData?.isNewBuild ?? false}
-          className="h-4 w-4 rounded border-gray-300 text-blue-600"
+          className="h-4 w-4 rounded border-gray-300 text-red-600"
         />
         <span className="text-sm text-gray-700">{tPropertyForm("newBuild")}</span>
       </label>
+
+      {/* Video + 3D tour (optional links) */}
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <div>
+          <label htmlFor="videoUrl" className="block text-sm font-medium text-gray-700 mb-1">
+            {tPropertyForm("videoUrl")}
+          </label>
+          <input
+            type="url"
+            id="videoUrl"
+            name="videoUrl"
+            inputMode="url"
+            defaultValue={initialData?.videoUrl || ""}
+            className={inputClass}
+            placeholder="https://www.youtube.com/watch?v=…"
+          />
+          <p className="mt-1 text-xs text-gray-500">{tPropertyForm("videoUrlHint")}</p>
+        </div>
+        <div>
+          <label htmlFor="virtualTourUrl" className="block text-sm font-medium text-gray-700 mb-1">
+            {tPropertyForm("virtualTourUrl")}
+          </label>
+          <input
+            type="url"
+            id="virtualTourUrl"
+            name="virtualTourUrl"
+            inputMode="url"
+            defaultValue={initialData?.virtualTourUrl || ""}
+            className={inputClass}
+            placeholder="https://my.matterport.com/show/?m=…"
+          />
+          <p className="mt-1 text-xs text-gray-500">{tPropertyForm("virtualTourUrlHint")}</p>
+        </div>
+      </div>
 
       {/* Location */}
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">

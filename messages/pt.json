@@ -141,7 +141,9 @@
     "propertiesFound": "{count, plural, =0 {Nenhum imóvel encontrado} =1 {1 imóvel encontrado} other {# imóveis encontrados}}",
     "beFirst": "Seja o primeiro a anunciar",
     "perMonth": "/mês",
-    "priceReducedBadge": "−{percent} %"
+    "priceReducedBadge": "−{percent} %",
+    "badgeVideo": "Vídeo",
+    "badgeTour": "3D"
   },
   "ContactBox": {
     "priceLabel": "Preço",
@@ -193,7 +195,15 @@
     "descriptionTitle": "Descrição",
     "locationTitle": "Localização",
     "mapUnavailableTitle": "Mapa indisponível",
-    "mapUnavailableDesc": "Este anúncio não tem coordenadas GPS guardadas."
+    "mapUnavailableDesc": "Este anúncio não tem coordenadas GPS guardadas.",
+    "mediaTitle": "Vídeo e visita virtual 3D",
+    "mediaVideo": "Vídeo",
+    "mediaTour": "Visita 3D",
+    "mediaPlayVideo": "Reproduzir vídeo",
+    "mediaStartTour": "Iniciar visita 3D",
+    "mediaOpenVideo": "Abrir vídeo",
+    "mediaOpenTour": "Abrir visita 3D",
+    "mediaOpenFull": "Abrir numa nova janela"
   },
   "Filters": {
     "title": "Filtros",
@@ -275,7 +285,11 @@
     "statusDraft": "Rascunho",
     "statusArchived": "Arquivado",
     "contactPhone": "Telefone de contacto",
-    "newBuild": "Construção nova"
+    "newBuild": "Construção nova",
+    "videoUrl": "Link do vídeo",
+    "videoUrlHint": "YouTube, Vimeo ou um ficheiro .mp4 (opcional)",
+    "virtualTourUrl": "Link da visita 3D",
+    "virtualTourUrlHint": "Matterport, Kuula, etc. (opcional)"
   },
   "AgencySetupForm": {
     "agencyNameLabel": "Nome da agência",
