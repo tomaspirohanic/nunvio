@@ -6,8 +6,8 @@ export default async function ForgotPasswordPage() {
   const t = await getTranslations("Auth");
 
   return (
-    <main className="min-h-[70vh] flex items-center justify-center px-4 py-16">
-      <div className="w-full max-w-md rounded-2xl border border-gray-200 bg-white p-8 shadow-sm">
+    <main className="flex justify-center px-4 py-6 sm:min-h-[70vh] sm:items-center sm:py-16">
+      <div className="w-full max-w-md rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
         <div className="text-center">
           <Link
             href="/"

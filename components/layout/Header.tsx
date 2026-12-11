@@ -15,6 +15,14 @@ export default function Header() {
   const tc = useTranslations("Common");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
+  // Close the mobile menu whenever the page changes, so it never stays open
+  // over the next page (e.g. over the login form).
+  const [menuPathname, setMenuPathname] = useState(pathname);
+  if (menuPathname !== pathname) {
+    setMenuPathname(pathname);
+    setIsMobileMenuOpen(false);
+  }
+
   return (
     <header className="border-b border-gray-200 bg-white sticky top-0 z-50 shadow-sm">
       <div className="mx-auto max-w-7xl px-4">
@@ -155,7 +163,12 @@ export default function Header() {
               </Link>
             )}
             <div className="px-4 py-2">
-              <AddPropertyButton variant="primary" size="sm" className="w-full">
+              <AddPropertyButton
+                variant="primary"
+                size="sm"
+                className="w-full"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
                 {t("addProperty")}
               </AddPropertyButton>
             </div>
