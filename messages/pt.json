@@ -45,7 +45,8 @@
     "listProperty": "Anunciar imóvel",
     "browseProperties": "Ver imóveis",
     "imageAlt": "Cidade histórica com rio e pontes",
-    "subtitleGeneric": "Apartamentos, moradias e terrenos de imobiliárias num só lugar"
+    "subtitleGeneric": "Apartamentos, moradias e terrenos de imobiliárias num só lugar",
+    "mapSearch": "Pesquisar no mapa"
   },
   "Search": {
     "heroTitle": "Escolher bem é essencial",

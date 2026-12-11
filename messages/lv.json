@@ -45,7 +45,8 @@
     "listProperty": "Ievietojiet sludinājumu",
     "browseProperties": "Pārlūkot īpašumus",
     "imageAlt": "Vēsturiska pilsēta ar upi un tiltiem",
-    "subtitleGeneric": "Dzīvokļi, mājas un zeme no nekustamo īpašumu aģentūrām vienuviet"
+    "subtitleGeneric": "Dzīvokļi, mājas un zeme no nekustamo īpašumu aģentūrām vienuviet",
+    "mapSearch": "Meklēt kartē"
   },
   "Search": {
     "heroTitle": "Pareizā izvēle ir galvenais",

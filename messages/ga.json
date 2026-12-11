@@ -45,7 +45,8 @@
     "listProperty": "Fógair do réadmhaoin",
     "browseProperties": "Brabhsáil réadmhaoine",
     "imageAlt": "Cathair stairiúil le habhainn agus droichid",
-    "subtitleGeneric": "Árasáin, tithe agus talamh ó ghníomhaireachtaí eastáit in aon áit amháin"
+    "subtitleGeneric": "Árasáin, tithe agus talamh ó ghníomhaireachtaí eastáit in aon áit amháin",
+    "mapSearch": "Cuardaigh ar an léarscáil"
   },
   "Search": {
     "heroTitle": "Is é an rogha cheart an eochair",

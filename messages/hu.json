@@ -45,7 +45,8 @@
     "listProperty": "Hirdesse ingatlanát",
     "browseProperties": "Ingatlanok böngészése",
     "imageAlt": "Történelmi város folyóval és hidakkal",
-    "subtitleGeneric": "Lakások, házak és telkek ingatlanirodáktól egy helyen"
+    "subtitleGeneric": "Lakások, házak és telkek ingatlanirodáktól egy helyen",
+    "mapSearch": "Keresés a térképen"
   },
   "Search": {
     "heroTitle": "A jó választás a kulcs",

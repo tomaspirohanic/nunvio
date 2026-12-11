@@ -94,7 +94,10 @@ export default function SearchLayout({
   const splitRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const fromUrl = new URLSearchParams(window.location.search).get("view");
+    const sp = new URLSearchParams(window.location.search);
+    const fromUrl = sp.get("view");
+    // "Search on the map" from the home page: phones open on the map too.
+    if (sp.has("near") && !window.matchMedia("(min-width: 1024px)").matches) setMobileMap(true);
     let saved: string | null = null;
     let savedPct: string | null = null;
     try {
@@ -1319,9 +1322,43 @@ export default function SearchLayout({
               mobileMap
                 ? "fixed inset-x-0 top-16 bottom-0 z-[650] pb-16 lg:static lg:z-0 lg:pb-0"
                 : "hidden relative z-0"
-            } ${showMap ? "lg:block" : "lg:hidden"} w-full lg:flex-1 lg:min-w-0 lg:h-full overflow-hidden bg-white`}
+            } ${showMap ? "lg:block" : "lg:hidden"} w-full lg:flex-1 lg:min-w-0 lg:h-full overflow-hidden bg-white flex flex-col`}
           >
-            <div className="h-full w-full">
+            {/* Phones: the search stays at hand above the map. A tap goes
+                back to the search bar to change the place or the filters. */}
+            {mobileMap && (
+              <div className="lg:hidden flex gap-2 px-3 py-2 border-b border-gray-200 bg-white">
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMobileMap(false);
+                    window.scrollTo({ top: 0 });
+                  }}
+                  className="flex-1 min-w-0 inline-flex items-center gap-2 rounded-full border border-gray-200 px-4 py-2.5 text-sm shadow-sm text-left"
+                >
+                  <svg className="w-4 h-4 text-red-600 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+                    <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" />
+                    <circle cx="12" cy="9.5" r="2.5" />
+                  </svg>
+                  <span className="font-semibold text-gray-900 shrink-0">{tSearch("whereLabel")}</span>
+                  <span className={`truncate ${location ? "text-gray-900" : "text-gray-400"}`}>
+                    {location || tSearch("wherePlaceholder")}
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMobileMap(false);
+                    window.scrollTo({ top: 0 });
+                  }}
+                  className="inline-flex items-center gap-1.5 rounded-full border border-gray-200 px-4 py-2.5 text-sm font-medium text-gray-900 shadow-sm"
+                >
+                  <SlidersHorizontal className="w-4 h-4" />
+                  {tSearch("filter")}
+                </button>
+              </div>
+            )}
+            <div className="flex-1 min-h-0 w-full">
               <MapSearch
                 key={mobileMap ? "mobile" : "desktop"}
                 fallback={properties as unknown as Array<{ latitude: number | null; longitude: number | null }>}

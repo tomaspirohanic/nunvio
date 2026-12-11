@@ -45,7 +45,8 @@
     "listProperty": "发布房源",
     "browseProperties": "浏览房产",
     "imageAlt": "有河流和桥梁的历史城市",
-    "subtitleGeneric": "汇集房产中介的公寓、住宅和土地"
+    "subtitleGeneric": "汇集房产中介的公寓、住宅和土地",
+    "mapSearch": "在地图上搜索"
   },
   "Search": {
     "heroTitle": "选对才是关键",

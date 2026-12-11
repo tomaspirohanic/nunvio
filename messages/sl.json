@@ -45,7 +45,8 @@
     "listProperty": "Objavite nepremičnino",
     "browseProperties": "Prebrskajte nepremičnine",
     "imageAlt": "Zgodovinsko mesto z reko in mostovi",
-    "subtitleGeneric": "Stanovanja, hiše in zemljišča nepremičninskih agencij na enem mestu"
+    "subtitleGeneric": "Stanovanja, hiše in zemljišča nepremičninskih agencij na enem mestu",
+    "mapSearch": "Iskanje na zemljevidu"
   },
   "Search": {
     "heroTitle": "Prava izbira je ključna",

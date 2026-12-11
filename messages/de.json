@@ -35,7 +35,8 @@
     "listProperty": "Immobilie inserieren",
     "browseProperties": "Immobilien durchsuchen",
     "imageAlt": "Historische Stadt mit Fluss und Brücken",
-    "subtitleGeneric": "Wohnungen, Häuser und Grundstücke von Maklern an einem Ort"
+    "subtitleGeneric": "Wohnungen, Häuser und Grundstücke von Maklern an einem Ort",
+    "mapSearch": "Auf der Karte suchen"
   },
   "Search": {
     "where": "Wo",

@@ -45,7 +45,8 @@
     "listProperty": "Sæt din bolig til salg",
     "browseProperties": "Se boliger",
     "imageAlt": "Historisk by med flod og broer",
-    "subtitleGeneric": "Lejligheder, huse og grunde fra ejendomsmæglere ét sted"
+    "subtitleGeneric": "Lejligheder, huse og grunde fra ejendomsmæglere ét sted",
+    "mapSearch": "Søg på kortet"
   },
   "Search": {
     "heroTitle": "Det rigtige valg er nøglen",

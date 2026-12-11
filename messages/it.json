@@ -45,7 +45,8 @@
     "listProperty": "Pubblica il tuo immobile",
     "browseProperties": "Sfoglia gli immobili",
     "imageAlt": "Città storica con fiume e ponti",
-    "subtitleGeneric": "Appartamenti, case e terreni delle agenzie immobiliari in un unico posto"
+    "subtitleGeneric": "Appartamenti, case e terreni delle agenzie immobiliari in un unico posto",
+    "mapSearch": "Cerca sulla mappa"
   },
   "Search": {
     "heroTitle": "Scegliere bene è fondamentale",

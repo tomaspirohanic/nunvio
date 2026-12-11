@@ -45,7 +45,8 @@
     "listProperty": "Pridať inzerát",
     "browseProperties": "Prehľadať nehnuteľnosti",
     "imageAlt": "Historické mesto s riekou a mostmi",
-    "subtitleGeneric": "Byty, domy a pozemky od realitných kancelárií na jednom mieste"
+    "subtitleGeneric": "Byty, domy a pozemky od realitných kancelárií na jednom mieste",
+    "mapSearch": "Vyhľadávať na mape"
   },
   "Search": {
     "heroTitle": "Vybrať správne je kľúčové",

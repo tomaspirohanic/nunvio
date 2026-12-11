@@ -107,3 +107,32 @@ export function pickSupportedLocaleFromAcceptLanguage(
 
   return fallback;
 }
+
+/** Visitor's approximate position from the hosting's IP location headers. */
+export function getVisitorLocationFromHeaders(
+  headers: Headers
+): { lat: number; lng: number; city: string | null } | null {
+  const lat = Number(headers.get("x-vercel-ip-latitude"));
+  const lng = Number(headers.get("x-vercel-ip-longitude"));
+  if (!headers.get("x-vercel-ip-latitude") || !Number.isFinite(lat) || !Number.isFinite(lng)) {
+    return null;
+  }
+  if (Math.abs(lat) > 90 || Math.abs(lng) > 180) return null;
+  let city: string | null = headers.get("x-vercel-ip-city");
+  try {
+    city = city ? decodeURIComponent(city) : null;
+  } catch {
+    city = null;
+  }
+  return { lat, lng, city: city?.trim() ? city.trim().slice(0, 80) : null };
+}
+
+/**
+ * Map area around the visitor for "Search on the map": the city and its
+ * surroundings (about 13 km each way). [west, south, east, north]
+ */
+export function visitorAreaBbox(lat: number, lng: number): [number, number, number, number] {
+  const dLat = 0.12;
+  const dLng = dLat / Math.max(0.2, Math.cos((lat * Math.PI) / 180));
+  return [lng - dLng, lat - dLat, lng + dLng, lat + dLat];
+}
