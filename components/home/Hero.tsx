@@ -15,8 +15,11 @@ interface HeroProps {
   propertyCount: number;
 }
 
-type HeroVariant = "interior" | "rooftops" | "house" | "soft";
-const HERO_VARIANT = "soft" as HeroVariant;
+type HeroVariant =
+  | "interior" | "sunlit" | "calm" | "windows"
+  | "rooftops" | "misty" | "prague" | "siena"
+  | "house" | "soft";
+const HERO_VARIANT = "siena" as HeroVariant;
 
 // Per-photo framing and overlay strength (bright photos need a bit more
 // shading so the white title stays readable).
@@ -31,6 +34,30 @@ const PHOTOS: Record<
   rooftops: {
     position: "50% 45%",
     overlay: "bg-gradient-to-b from-black/35 via-black/25 to-black/45",
+  },
+  sunlit: {
+    position: "50% 55%",
+    overlay: "bg-gradient-to-b from-black/45 via-black/40 to-black/50",
+  },
+  calm: {
+    position: "50% 50%",
+    overlay: "bg-gradient-to-b from-black/45 via-black/40 to-black/50",
+  },
+  windows: {
+    position: "50% 55%",
+    overlay: "bg-gradient-to-b from-black/40 via-black/35 to-black/50",
+  },
+  misty: {
+    position: "50% 50%",
+    overlay: "bg-gradient-to-b from-black/35 via-black/30 to-black/45",
+  },
+  prague: {
+    position: "50% 45%",
+    overlay: "bg-gradient-to-b from-black/35 via-black/30 to-black/45",
+  },
+  siena: {
+    position: "50% 85%",
+    overlay: "bg-gradient-to-b from-black/35 via-black/30 to-black/45",
   },
   house: {
     position: "50% 55%",
