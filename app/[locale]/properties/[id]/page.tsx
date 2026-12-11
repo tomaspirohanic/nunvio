@@ -378,14 +378,6 @@ export default async function PropertyDetailPage({
             />
 
 
-            {(property.videoUrl || property.virtualTourUrl) && (
-              <ListingMediaSection
-                videoUrl={property.videoUrl}
-                virtualTourUrl={property.virtualTourUrl}
-                title={displayTitle}
-              />
-            )}
-
             {/* Description */}
             <div className="mt-6 rounded-2xl border border-gray-200 bg-white p-6">
               <h2 className="text-xl font-semibold text-gray-950">
@@ -395,6 +387,14 @@ export default async function PropertyDetailPage({
                 {displayDescription}
               </p>
             </div>
+
+            {(property.videoUrl || property.virtualTourUrl) && (
+              <ListingMediaSection
+                videoUrl={property.videoUrl}
+                virtualTourUrl={property.virtualTourUrl}
+                title={displayTitle}
+              />
+            )}
 
             {/* Map */}
             <div className="mt-6 rounded-2xl border border-gray-200 bg-white p-6">
