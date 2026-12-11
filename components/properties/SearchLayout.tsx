@@ -447,7 +447,7 @@ export default function SearchLayout({
       <div className="w-full bg-white border-b border-gray-200 p-4 z-10 sticky top-0">
         <div
           ref={barRef}
-          className="max-w-7xl mx-auto flex flex-col lg:flex-row lg:items-center lg:justify-between w-full gap-3 lg:gap-4"
+          className="max-w-7xl 2xl:max-w-[1600px] mx-auto flex flex-col lg:flex-row lg:items-center lg:justify-between w-full gap-3 lg:gap-4"
         >
           {/* Inputs group */}
           <div className="w-full lg:flex-1 min-w-0">
@@ -455,7 +455,7 @@ export default function SearchLayout({
               <div className="flex flex-col lg:flex-row gap-3 lg:gap-4 items-stretch lg:items-center">
                 {/* Where */}
                 <div
-                  className="relative flex items-center px-3 py-2 gap-2 w-full lg:w-auto lg:flex-[2] lg:min-w-[220px] cursor-pointer hover:bg-gray-50 rounded-lg min-h-12"
+                  className="relative flex items-center px-3 py-2 gap-2 w-full lg:w-auto lg:flex-[2] lg:min-w-[140px] xl:min-w-[180px] cursor-pointer hover:bg-gray-50 rounded-lg min-h-12"
                   onClick={() => {
                     whereInputRef.current?.focus();
                     setActiveDropdown(null);
@@ -522,7 +522,7 @@ export default function SearchLayout({
 
                 {/* Offer */}
                 <div
-                  className="relative hidden lg:flex items-center px-3 py-2 gap-2 w-full lg:w-auto lg:flex-[1] lg:min-w-[160px] cursor-pointer hover:bg-gray-50 rounded-lg min-h-12 border-b border-gray-100 lg:border-b-0"
+                  className="relative hidden lg:flex items-center px-3 py-2 gap-2 w-full lg:w-auto lg:flex-[1] lg:min-w-0 xl:flex-none xl:w-[210px] cursor-pointer hover:bg-gray-50 rounded-lg min-h-12 border-b border-gray-100 lg:border-b-0"
                   onClick={() => {
                     setActiveDropdown((prev) => (prev === "offer" ? null : "offer"));
                     setShowDropdown(false);
@@ -609,7 +609,7 @@ export default function SearchLayout({
 
                 {/* What */}
                 <div
-                  className="relative hidden lg:flex items-center px-3 py-2 gap-2 w-full lg:w-auto lg:flex-[1.5] lg:min-w-[240px] cursor-pointer hover:bg-gray-50 rounded-lg min-h-12 border-b border-gray-100 lg:border-b-0"
+                  className="relative hidden lg:flex items-center px-3 py-2 gap-2 w-full lg:w-auto lg:flex-[1.5] lg:min-w-0 xl:flex-none xl:w-[310px] cursor-pointer hover:bg-gray-50 rounded-lg min-h-12 border-b border-gray-100 lg:border-b-0"
                   onClick={() => {
                     setActiveDropdown(null);
                     setShowDropdown(false);
@@ -837,7 +837,7 @@ export default function SearchLayout({
                   }`}
                 >
                   <Icon className="h-4 w-4" aria-hidden />
-                  <span className="hidden 2xl:inline">{label}</span>
+                  <span className="hidden min-[1800px]:inline">{label}</span>
                 </button>
               ))}
             </div>
@@ -1322,7 +1322,7 @@ export default function SearchLayout({
               mobileMap
                 ? "fixed inset-x-0 top-16 bottom-0 z-[650] pb-16 lg:static lg:z-0 lg:pb-0"
                 : "hidden relative z-0"
-            } ${showMap ? "lg:block" : "lg:hidden"} w-full lg:flex-1 lg:min-w-0 lg:h-full overflow-hidden bg-white flex flex-col`}
+            } ${showMap ? "lg:block" : "lg:hidden"} w-full lg:flex-1 lg:min-w-0 lg:h-full overflow-hidden bg-white flex flex-col lg:block`}
           >
             {/* Phones: the search stays at hand above the map. A tap goes
                 back to the search bar to change the place or the filters. */}
@@ -1358,7 +1358,7 @@ export default function SearchLayout({
                 </button>
               </div>
             )}
-            <div className="flex-1 min-h-0 w-full">
+            <div className="flex-1 min-h-0 w-full lg:h-full">
               <MapSearch
                 key={mobileMap ? "mobile" : "desktop"}
                 fallback={properties as unknown as Array<{ latitude: number | null; longitude: number | null }>}
