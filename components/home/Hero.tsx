@@ -3,8 +3,9 @@
 // ============================================
 // HERO SECTION COMPONENT
 // ============================================
-// Large hero section with background image and search bar
-// Zillow/Airbnb style with overlay and centered content
+// Large hero section with background image and search bar.
+// The image is self-hosted in /public/hero (Unsplash License, free for
+// commercial use; source in /public/hero/CREDITS.md).
 // ============================================
 
 import { useTranslations } from "next-intl";
@@ -22,11 +23,15 @@ export default function Hero({ propertyCount }: HeroProps) {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0">
         <img
-          src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1920&h=1080&fit=crop&q=80"
+          src="/hero/city-river-1280.webp"
+          srcSet="/hero/city-river-1280.webp 1280w, /hero/city-river-2400.webp 2400w"
+          sizes="100vw"
           alt={t("imageAlt")}
+          fetchPriority="high"
           className="w-full h-full object-cover"
+          style={{ objectPosition: "50% 45%" }}
         />
-        <div className="absolute inset-0 bg-black/40"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-black/35 via-black/30 to-black/45"></div>
       </div>
 
       {/* Content */}
@@ -34,7 +39,7 @@ export default function Hero({ propertyCount }: HeroProps) {
         <div className="w-[95%] max-w-7xl mx-auto">
           {/* Title and Subtitle */}
           <div className="text-center mb-8">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 drop-shadow-lg">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 tracking-tight drop-shadow-lg">
               {t("title")}
             </h1>
             <p className="text-lg md:text-xl text-white/90 drop-shadow-md">
