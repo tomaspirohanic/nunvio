@@ -143,7 +143,8 @@
     "perMonth": "/月",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "视频",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "精选"
   },
   "ContactBox": {
     "priceLabel": "价格",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "精品房产",
     "latestTitle": "最新房源",
-    "showAll": "查看全部"
+    "showAll": "查看全部",
+    "popularTitle": "最受欢迎的房源"
   },
   "DashboardProperties": {
     "title": "我的房产",
@@ -800,7 +802,9 @@
     "loan": "贷款",
     "ownFunds": "自有资金",
     "totalInterest": "总利息",
-    "disclaimer": "按市场常见利率的估算。您的银行报价可能不同。"
+    "disclaimer": "按市场常见利率的估算。您的银行报价可能不同。",
+    "propertyPrice": "房产价格",
+    "searchUpTo": "显示 {price} 以内的房源"
   },
   "Nearby": {
     "title": "周边",

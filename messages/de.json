@@ -142,7 +142,8 @@
     "perMonth": "/Monat",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Video",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Premium"
   },
   "Filters": {
     "title": "Filter",
@@ -175,7 +176,8 @@
   "Home": {
     "featuredTitle": "Premium-Immobilien",
     "latestTitle": "Neueste Immobilien",
-    "showAll": "Alle anzeigen"
+    "showAll": "Alle anzeigen",
+    "popularTitle": "Beliebteste Immobilien"
   },
   "DashboardProperties": {
     "title": "Meine Immobilien",
@@ -810,7 +812,9 @@
     "loan": "Darlehen",
     "ownFunds": "Eigenkapital",
     "totalInterest": "Zinsen insgesamt",
-    "disclaimer": "Unverbindliche Berechnung mit marktüblichen Zinsen. Das Angebot Ihrer Bank kann abweichen."
+    "disclaimer": "Unverbindliche Berechnung mit marktüblichen Zinsen. Das Angebot Ihrer Bank kann abweichen.",
+    "propertyPrice": "Kaufpreis",
+    "searchUpTo": "Immobilien bis {price} anzeigen"
   },
   "Nearby": {
     "title": "In der Nähe",

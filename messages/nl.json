@@ -143,7 +143,8 @@
     "perMonth": "/maand",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Video",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Premium"
   },
   "ContactBox": {
     "priceLabel": "Prijs",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Uitgelichte woningen",
     "latestTitle": "Nieuwste woningen",
-    "showAll": "Alles tonen"
+    "showAll": "Alles tonen",
+    "popularTitle": "Populairste woningen"
   },
   "DashboardProperties": {
     "title": "Mijn woningen",
@@ -800,7 +802,9 @@
     "loan": "Lening",
     "ownFunds": "Eigen middelen",
     "totalInterest": "Totale rente",
-    "disclaimer": "Indicatieve berekening met gangbare marktrentes. Het aanbod van je bank kan afwijken."
+    "disclaimer": "Indicatieve berekening met gangbare marktrentes. Het aanbod van je bank kan afwijken.",
+    "propertyPrice": "Prijs van de woning",
+    "searchUpTo": "Toon woningen tot {price}"
   },
   "Nearby": {
     "title": "In de buurt",

@@ -15,6 +15,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import PropertyPrice from "@/components/properties/PropertyPrice";
 import PropertyDetailMapClient from "@/components/properties/PropertyDetailMapClient";
 import PropertyGallery from "@/components/properties/PropertyGallery";
+import ListingViewBeacon from "@/components/properties/ListingViewBeacon";
 import ListingMediaSection, { ListingMediaJump } from "@/components/properties/ListingMediaSection";
 import ContactBox from "@/components/properties/ContactBox";
 import AreaValue from "@/components/common/AreaValue";
@@ -281,6 +282,7 @@ export default async function PropertyDetailPage({
   return (
     <div className="bg-white">
       <div className="max-w-7xl mx-auto px-4 mt-6">
+        <ListingViewBeacon id={property.id} />
         <PropertyGallery images={galleryImages} />
         {(property.videoUrl || property.virtualTourUrl) && (
           <ListingMediaJump hasVideo={Boolean(property.videoUrl)} hasTour={Boolean(property.virtualTourUrl)} />
@@ -375,21 +377,6 @@ export default async function PropertyDetailPage({
               priceChanges={property.priceChanges}
             />
 
-            {property.offerType === "SALE" && property.price > 0 && (
-              <MortgageCalculator
-                price={property.price}
-                currency={property.currency}
-                defaults={countryConfig(property.countryCode).mortgage}
-              />
-            )}
-
-            {(property.videoUrl || property.virtualTourUrl) && (
-              <ListingMediaSection
-                videoUrl={property.videoUrl}
-                virtualTourUrl={property.virtualTourUrl}
-                title={displayTitle}
-              />
-            )}
 
             {/* Description */}
             <div className="mt-6 rounded-2xl border border-gray-200 bg-white p-6">
@@ -400,6 +387,14 @@ export default async function PropertyDetailPage({
                 {displayDescription}
               </p>
             </div>
+
+            {(property.videoUrl || property.virtualTourUrl) && (
+              <ListingMediaSection
+                videoUrl={property.videoUrl}
+                virtualTourUrl={property.virtualTourUrl}
+                title={displayTitle}
+              />
+            )}
 
             {/* Map */}
             <div className="mt-6 rounded-2xl border border-gray-200 bg-white p-6">
@@ -430,6 +425,14 @@ export default async function PropertyDetailPage({
             {property.showOnMap !== false && property.latitude && property.longitude ? (
               <NearbyPlaces propertyId={property.id} />
             ) : null}
+
+            {property.offerType === "SALE" && property.price > 0 && (
+              <MortgageCalculator
+                price={property.price}
+                currency={property.currency}
+                defaults={countryConfig(property.countryCode).mortgage}
+              />
+            )}
           </div>
 
           {/* Right column */}

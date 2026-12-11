@@ -143,7 +143,8 @@
     "perMonth": "/month",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Video",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Premium"
   },
   "ContactBox": {
     "priceLabel": "Price",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Premium Properties",
     "latestTitle": "Latest properties",
-    "showAll": "Show all"
+    "showAll": "Show all",
+    "popularTitle": "Most popular properties"
   },
   "DashboardProperties": {
     "title": "My Properties",
@@ -800,7 +802,9 @@
     "loan": "Loan",
     "ownFunds": "Your own funds",
     "totalInterest": "Total interest",
-    "disclaimer": "Indicative calculation with typical market rates. Your bank's offer may differ."
+    "disclaimer": "Indicative calculation with typical market rates. Your bank's offer may differ.",
+    "propertyPrice": "Property price",
+    "searchUpTo": "Show properties up to {price}"
   },
   "Nearby": {
     "title": "What's nearby",

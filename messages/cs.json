@@ -143,7 +143,8 @@
     "perMonth": "/měs.",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Video",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Prémiové"
   },
   "ContactBox": {
     "priceLabel": "Cena",
@@ -273,7 +274,8 @@
   "Home": {
     "featuredTitle": "Prémiové nemovitosti",
     "latestTitle": "Nejnovější nemovitosti",
-    "showAll": "Zobrazit vše"
+    "showAll": "Zobrazit vše",
+    "popularTitle": "Nejoblíbenější nemovitosti"
   },
   "AgencyDashboard": {
     "registerHeading": "Registrace kanceláře",
@@ -801,7 +803,9 @@
     "loan": "Výše úvěru",
     "ownFunds": "Vaše vlastní zdroje",
     "totalInterest": "Úroky celkem",
-    "disclaimer": "Orientační výpočet s běžnými tržními sazbami. Nabídka vaší banky se může lišit."
+    "disclaimer": "Orientační výpočet s běžnými tržními sazbami. Nabídka vaší banky se může lišit.",
+    "propertyPrice": "Cena nemovitosti",
+    "searchUpTo": "Zobrazit nemovitosti do {price}"
   },
   "Nearby": {
     "title": "Okolí",

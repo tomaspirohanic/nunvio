@@ -143,7 +143,8 @@
     "perMonth": "/mesec",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Video",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Premium"
   },
   "ContactBox": {
     "priceLabel": "Cena",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Premium nepremičnine",
     "latestTitle": "Najnovejše nepremičnine",
-    "showAll": "Prikaži vse"
+    "showAll": "Prikaži vse",
+    "popularTitle": "Najbolj priljubljene nepremičnine"
   },
   "DashboardProperties": {
     "title": "Moje nepremičnine",
@@ -800,7 +802,9 @@
     "loan": "Kredit",
     "ownFunds": "Lastna sredstva",
     "totalInterest": "Skupne obresti",
-    "disclaimer": "Okvirni izračun z običajnimi tržnimi obrestmi. Ponudba vaše banke se lahko razlikuje."
+    "disclaimer": "Okvirni izračun z običajnimi tržnimi obrestmi. Ponudba vaše banke se lahko razlikuje.",
+    "propertyPrice": "Cena nepremičnine",
+    "searchUpTo": "Prikaži nepremičnine do {price}"
   },
   "Nearby": {
     "title": "V bližini",

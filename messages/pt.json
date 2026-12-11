@@ -143,7 +143,8 @@
     "perMonth": "/mês",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Vídeo",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Destaque"
   },
   "ContactBox": {
     "priceLabel": "Preço",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Imóveis em destaque",
     "latestTitle": "Imóveis mais recentes",
-    "showAll": "Ver todos"
+    "showAll": "Ver todos",
+    "popularTitle": "Imóveis mais populares"
   },
   "DashboardProperties": {
     "title": "Os meus imóveis",
@@ -800,7 +802,9 @@
     "loan": "Empréstimo",
     "ownFunds": "Capitais próprios",
     "totalInterest": "Juros totais",
-    "disclaimer": "Cálculo indicativo com taxas típicas do mercado. A oferta do seu banco pode ser diferente."
+    "disclaimer": "Cálculo indicativo com taxas típicas do mercado. A oferta do seu banco pode ser diferente.",
+    "propertyPrice": "Preço do imóvel",
+    "searchUpTo": "Ver imóveis até {price}"
   },
   "Nearby": {
     "title": "Nas proximidades",

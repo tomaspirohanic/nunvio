@@ -143,7 +143,8 @@
     "perMonth": "/mese",
     "priceReducedBadge": "−{percent} %",
     "badgeVideo": "Video",
-    "badgeTour": "3D"
+    "badgeTour": "3D",
+    "badgePremium": "Premium"
   },
   "ContactBox": {
     "priceLabel": "Prezzo",
@@ -236,7 +237,8 @@
   "Home": {
     "featuredTitle": "Immobili premium",
     "latestTitle": "Ultimi immobili",
-    "showAll": "Mostra tutti"
+    "showAll": "Mostra tutti",
+    "popularTitle": "Immobili più popolari"
   },
   "DashboardProperties": {
     "title": "I miei immobili",
@@ -800,7 +802,9 @@
     "loan": "Mutuo",
     "ownFunds": "Fondi propri",
     "totalInterest": "Interessi totali",
-    "disclaimer": "Calcolo indicativo con tassi di mercato tipici. L'offerta della tua banca può essere diversa."
+    "disclaimer": "Calcolo indicativo con tassi di mercato tipici. L'offerta della tua banca può essere diversa.",
+    "propertyPrice": "Prezzo dell'immobile",
+    "searchUpTo": "Mostra immobili fino a {price}"
   },
   "Nearby": {
     "title": "Nei dintorni",
