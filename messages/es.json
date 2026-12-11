@@ -45,7 +45,8 @@
     "listProperty": "Publicar propiedad",
     "browseProperties": "Explorar propiedades",
     "imageAlt": "Ciudad histórica con río y puentes",
-    "subtitleGeneric": "Pisos, casas y terrenos de inmobiliarias en un solo lugar"
+    "subtitleGeneric": "Pisos, casas y terrenos de inmobiliarias en un solo lugar",
+    "mapSearch": "Buscar en el mapa"
   },
   "Search": {
     "heroTitle": "Elegir bien es la clave",

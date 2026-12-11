@@ -45,7 +45,8 @@
     "listProperty": "Objavite nekretninu",
     "browseProperties": "Pregledajte nekretnine",
     "imageAlt": "Povijesni grad s rijekom i mostovima",
-    "subtitleGeneric": "Stanovi, kuće i zemljišta agencija za nekretnine na jednom mjestu"
+    "subtitleGeneric": "Stanovi, kuće i zemljišta agencija za nekretnine na jednom mjestu",
+    "mapSearch": "Pretraži na karti"
   },
   "Search": {
     "heroTitle": "Pravi izbor je ključ",

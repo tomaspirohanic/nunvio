@@ -45,7 +45,8 @@
     "listProperty": "Lisa oma kuulutus",
     "browseProperties": "Sirvi kinnisvara",
     "imageAlt": "Ajalooline linn jõe ja sildadega",
-    "subtitleGeneric": "Korterid, majad ja krundid kinnisvarabüroodelt ühes kohas"
+    "subtitleGeneric": "Korterid, majad ja krundid kinnisvarabüroodelt ühes kohas",
+    "mapSearch": "Otsi kaardilt"
   },
   "Search": {
     "heroTitle": "Õige valik on võtmetähtsusega",

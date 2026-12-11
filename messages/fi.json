@@ -45,7 +45,8 @@
     "listProperty": "Ilmoita kohteesi",
     "browseProperties": "Selaa kohteita",
     "imageAlt": "Historiallinen kaupunki, jossa on joki ja siltoja",
-    "subtitleGeneric": "Asunnot, talot ja tontit kiinteistönvälittäjiltä yhdessä paikassa"
+    "subtitleGeneric": "Asunnot, talot ja tontit kiinteistönvälittäjiltä yhdessä paikassa",
+    "mapSearch": "Hae kartalta"
   },
   "Search": {
     "heroTitle": "Oikea valinta on avain",

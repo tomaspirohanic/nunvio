@@ -45,7 +45,8 @@
     "listProperty": "Dodaj ogłoszenie",
     "browseProperties": "Przeglądaj nieruchomości",
     "imageAlt": "Zabytkowe miasto z rzeką i mostami",
-    "subtitleGeneric": "Mieszkania, domy i działki od biur nieruchomości w jednym miejscu"
+    "subtitleGeneric": "Mieszkania, domy i działki od biur nieruchomości w jednym miejscu",
+    "mapSearch": "Szukaj na mapie"
   },
   "Search": {
     "heroTitle": "Dobry wybór to podstawa",

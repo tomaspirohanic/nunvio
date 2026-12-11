@@ -45,7 +45,8 @@
     "listProperty": "Woning plaatsen",
     "browseProperties": "Woningen bekijken",
     "imageAlt": "Historische stad met rivier en bruggen",
-    "subtitleGeneric": "Appartementen, huizen en grond van makelaars op één plek"
+    "subtitleGeneric": "Appartementen, huizen en grond van makelaars op één plek",
+    "mapSearch": "Zoeken op de kaart"
   },
   "Search": {
     "heroTitle": "De juiste keuze maakt het verschil",

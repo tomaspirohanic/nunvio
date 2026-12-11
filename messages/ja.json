@@ -45,7 +45,8 @@
     "listProperty": "物件を掲載",
     "browseProperties": "物件を見る",
     "imageAlt": "川と橋のある歴史的な街並み",
-    "subtitleGeneric": "不動産会社のマンション・一戸建て・土地をまとめて"
+    "subtitleGeneric": "不動産会社のマンション・一戸建て・土地をまとめて",
+    "mapSearch": "地図で探す"
   },
   "Search": {
     "heroTitle": "大切なのは正しい選択",

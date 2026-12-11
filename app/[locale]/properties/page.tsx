@@ -3,6 +3,9 @@ import { comparePromotionThenDate } from "@/lib/listing";
 import { normalizeLocale, pickListingText } from "@/lib/listing-text";
 import { SEARCH_PAGE_SIZE, searchListings } from "@/lib/listing-search.server";
 import { parseListingSearchParams } from "@/lib/listing-search-params";
+import { headers } from "next/headers";
+import { redirect } from "next/navigation";
+import { getVisitorLocationFromHeaders, visitorAreaBbox } from "@/lib/geo-preferences";
 
 export default async function PropertiesPage({
   params,
@@ -14,6 +17,21 @@ export default async function PropertiesPage({
   const { locale } = await params;
   const sp = await searchParams;
   const localeTag = normalizeLocale(locale);
+
+  // "Search on the map" from the home page (?near=1): open the list + map
+  // around the visitor's city, taken from their IP location. Without a
+  // location (unknown IP) the map shows the visitor's country as usual.
+  if (sp.near === "1" && !sp.bbox && !sp.location && !sp.place && !sp.area) {
+    const visitor = getVisitorLocationFromHeaders(await headers());
+    const next = new URLSearchParams({ view: "split", near: "1" });
+    if (visitor) {
+      if (visitor.city) next.set("place", visitor.city);
+      next.set("bbox", visitorAreaBbox(visitor.lat, visitor.lng).map((n) => n.toFixed(5)).join(","));
+    } else {
+      next.set("near", "0");
+    }
+    redirect(`/${locale}/properties?${next.toString()}`);
+  }
 
   const filters = parseListingSearchParams(sp);
   const {

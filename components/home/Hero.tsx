@@ -9,6 +9,8 @@
 // ============================================
 
 import { useTranslations } from "next-intl";
+import { Map as MapIcon } from "lucide-react";
+import { Link } from "@/src/i18n/routing";
 import HeroSearch from "./HeroSearch";
 
 interface HeroProps {
@@ -52,6 +54,19 @@ export default function Hero({ propertyCount }: HeroProps) {
 
           {/* Search Bar */}
           <HeroSearch />
+
+          {/* Map search: opens the list + map view around the visitor's
+              area (from the hosting's location headers), no typing needed. */}
+          <div className="mt-5 flex justify-center">
+            <Link
+              href="/properties?near=1"
+              prefetch={false}
+              className="inline-flex items-center gap-2 rounded-full bg-white/95 px-5 py-2.5 text-sm md:text-base font-semibold text-gray-900 shadow-lg ring-1 ring-black/5 transition hover:bg-white hover:shadow-xl"
+            >
+              <MapIcon className="w-5 h-5 text-red-600" aria-hidden />
+              {t("mapSearch")}
+            </Link>
+          </div>
         </div>
       </div>
     </section>

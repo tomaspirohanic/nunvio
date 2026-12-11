@@ -45,7 +45,8 @@
     "listProperty": "List Your Property",
     "browseProperties": "Browse Properties",
     "imageAlt": "Historic city with a river and bridges",
-    "subtitleGeneric": "Flats, houses and land from real estate agencies in one place"
+    "subtitleGeneric": "Flats, houses and land from real estate agencies in one place",
+    "mapSearch": "Search on the map"
   },
   "Search": {
     "heroTitle": "Choosing right is the key",

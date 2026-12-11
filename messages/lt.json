@@ -45,7 +45,8 @@
     "listProperty": "Įdėkite skelbimą",
     "browseProperties": "Peržiūrėti objektus",
     "imageAlt": "Istorinis miestas su upe ir tiltais",
-    "subtitleGeneric": "Butai, namai ir sklypai iš nekilnojamojo turto agentūrų vienoje vietoje"
+    "subtitleGeneric": "Butai, namai ir sklypai iš nekilnojamojo turto agentūrų vienoje vietoje",
+    "mapSearch": "Ieškoti žemėlapyje"
   },
   "Search": {
     "heroTitle": "Teisingas pasirinkimas – svarbiausia",

@@ -45,7 +45,8 @@
     "listProperty": "Publier votre bien",
     "browseProperties": "Parcourir les biens",
     "imageAlt": "Ville historique avec rivière et ponts",
-    "subtitleGeneric": "Appartements, maisons et terrains des agences immobilières en un seul endroit"
+    "subtitleGeneric": "Appartements, maisons et terrains des agences immobilières en un seul endroit",
+    "mapSearch": "Rechercher sur la carte"
   },
   "Search": {
     "heroTitle": "Bien choisir, c'est essentiel",
