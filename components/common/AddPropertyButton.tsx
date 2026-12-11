@@ -9,8 +9,7 @@
 // ============================================
 
 import { useSession } from "next-auth/react";
-import { useRouter } from "@/src/i18n/routing";
-import { useLocale } from "next-intl";
+import { usePathname, useRouter } from "@/src/i18n/routing";
 import { useState } from "react";
 
 interface AddPropertyButtonProps {
@@ -18,6 +17,8 @@ interface AddPropertyButtonProps {
   size?: "sm" | "md" | "lg";
   className?: string;
   children?: React.ReactNode;
+  /** Called on every click, e.g. so the mobile menu can close itself. */
+  onClick?: () => void;
 }
 
 export default function AddPropertyButton({
@@ -25,21 +26,29 @@ export default function AddPropertyButton({
   size = "md",
   className = "",
   children,
+  onClick,
 }: AddPropertyButtonProps) {
   const { data: session, status } = useSession();
   const router = useRouter();
-  const locale = useLocale();
+  const pathname = usePathname();
   const [isLoading, setIsLoading] = useState(false);
 
+  // The header (and with it this button) stays mounted across page changes,
+  // so the busy state must be cleared once the navigation has finished —
+  // otherwise the button stayed stuck in its busy state forever.
+  const [loadingPathname, setLoadingPathname] = useState(pathname);
+  if (loadingPathname !== pathname) {
+    setLoadingPathname(pathname);
+    setIsLoading(false);
+  }
+
   const handleClick = () => {
+    onClick?.();
+    // Authenticated → create property page, otherwise → login
+    const target = session ? "/dashboard/properties/new" : "/login";
+    if (pathname === target) return; // already there, nothing to wait for
     setIsLoading(true);
-    if (session) {
-      // User is authenticated → go to create property page
-      router.push("/dashboard/properties/new");
-    } else {
-      // User is not authenticated → go to login
-      router.push("/login");
-    }
+    router.push(target);
   };
 
   const baseClasses = "font-semibold rounded-lg transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed";
@@ -61,9 +70,18 @@ export default function AddPropertyButton({
     <button
       onClick={handleClick}
       disabled={isLoading || status === "loading"}
+      aria-busy={isLoading}
       className={`${baseClasses} ${variantClasses[variant]} ${sizeClasses[size]} ${className}`}
     >
-      {isLoading ? "Loading..." : displayText}
+      <span className="inline-flex items-center justify-center gap-2">
+        {isLoading && (
+          <span
+            aria-hidden="true"
+            className="h-4 w-4 shrink-0 animate-spin rounded-full border-2 border-current border-t-transparent"
+          />
+        )}
+        {displayText}
+      </span>
     </button>
   );
 }

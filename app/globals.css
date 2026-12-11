@@ -34,3 +34,14 @@ body {
 .leaflet-control-attribution {
   display: none !important;
 }
+
+/* iPhone Safari zooms the whole page in when a text field with a font
+   smaller than 16px gets focus, which makes forms awkward to fill in on a
+   phone. Keep text fields at 16px on small screens. */
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  select,
+  textarea {
+    font-size: 16px;
+  }
+}
