@@ -11,3 +11,6 @@ All photos are from Unsplash under the Unsplash License (free for commercial use
 - misty: https://unsplash.com/photos/cut9J2RZvPA
 - prague: https://unsplash.com/photos/jSA2hOquHEw
 - siena: https://unsplash.com/photos/jfk_T5-dofE
+- dinant: https://unsplash.com/photos/cA3nB4bdZlY
+- archbridge: https://unsplash.com/photos/3afhMhzo-ow
+- rivertown: https://unsplash.com/photos/UFgeqO6WYc8

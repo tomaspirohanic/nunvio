@@ -18,8 +18,9 @@ interface HeroProps {
 type HeroVariant =
   | "interior" | "sunlit" | "calm" | "windows"
   | "rooftops" | "misty" | "prague" | "siena"
+  | "dinant" | "archbridge" | "rivertown"
   | "house" | "soft";
-const HERO_VARIANT = "siena" as HeroVariant;
+const HERO_VARIANT = "dinant" as HeroVariant;
 
 // Per-photo framing and overlay strength (bright photos need a bit more
 // shading so the white title stays readable).
@@ -58,6 +59,18 @@ const PHOTOS: Record<
   siena: {
     position: "50% 85%",
     overlay: "bg-gradient-to-b from-black/35 via-black/30 to-black/45",
+  },
+  dinant: {
+    position: "50% 50%",
+    overlay: "bg-gradient-to-b from-black/35 via-black/30 to-black/45",
+  },
+  archbridge: {
+    position: "50% 50%",
+    overlay: "bg-gradient-to-b from-black/40 via-black/35 to-black/45",
+  },
+  rivertown: {
+    position: "50% 55%",
+    overlay: "bg-gradient-to-b from-black/40 via-black/35 to-black/45",
   },
   house: {
     position: "50% 55%",
